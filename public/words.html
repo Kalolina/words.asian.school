@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word List &amp; Definitions · Vocabulary Words</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="/css/style.css?v=14">
+</head>
+<body class="words-page">
+  <div class="words-wrapper">
+    <header class="words-header">
+      <h1 class="words-title">📚 Word List &amp; Definitions</h1>
+      <p class="words-subtitle">All vocabulary words with English definitions and Thai translations</p>
+
+      <nav class="level-tabs" id="level-tabs" aria-label="Levels"></nav>
+
+      <div class="words-toolbar">
+        <input type="search" id="word-search" class="word-search" placeholder="🔍 Search words…" autocomplete="off">
+        <select id="voice-select" class="voice-select" aria-label="Voice"></select>
+      </div>
+    </header>
+
+    <main id="word-list" class="word-list" aria-live="polite">
+      <p class="loader-text">Loading words…</p>
+    </main>
+
+    <footer class="words-footer">
+      <a class="footer-link" href="/">← Back to the game</a>
+    </footer>
+  </div>
+
+  <script type="module" src="/js/word-list.js?v=14"></script>
+</body>
+</html>

@@ -1,0 +1,500 @@
+1|cat|🐱|A small furry pet that says meow
+1|dog|🐶|A pet that says woof
+1|pig|🐷|A pink farm animal that says oink
+1|hen|🐔|A bird that lays eggs
+1|sun|☀️|The big bright thing in the sky by day
+1|cup|☕|You can drink from this
+1|box|📦|You can put things inside this
+1|bus|🚌|A big vehicle that takes many people somewhere
+1|bed|🛏️|You sleep on this
+1|fox|🦊|An orange wild animal with a bushy tail
+1|hat|🎩|You wear this on your head
+1|web|🕸️|A spider makes one of these
+1|ant|🐜|A very small insect that walks in lines
+1|bag|👜|You carry your things in this
+1|bat|🦇|An animal that flies at night
+1|cap|🧢|A soft hat with a front peak
+1|ham|🍖|Thin meat often eaten at breakfast
+1|pan|🍳|You cook an egg in this
+1|van|🚐|A big car for carrying people or things
+1|map|🗺️|A picture that shows you how to find places
+1|fan|🌬️|An electric machine that blows cool air
+1|net|🥅|Woven strings used to catch fish or a ball
+1|pen|🖊️|You write with this
+1|ten|🔟|Nine plus one
+1|jet|✈️|A very fast airplane
+1|pet|🐕|An animal that lives in your home with you
+1|leg|🦵|The part of your body you walk with
+1|red|🔴|The colour of an apple or a fire engine
+1|den|🏕️|A cosy hidden place for playing
+1|wet|💧|The opposite of dry; covered in water
+1|six|6️⃣|Five plus one
+1|kid|🧒|A young child
+1|win|🏆|To come first in a game
+1|bib|🍼|A cloth a baby wears to keep its clothes clean
+1|pot|🍲|You cook soup in this
+1|hot|🔥|The opposite of cold
+1|mop|🧹|You clean the floor with this
+1|log|🪵|A thick piece of a cut-down tree
+1|fog|🌫️|A thick cloud near the ground
+1|hop|🐰|To jump on one or two feet
+1|bun|🥯|A soft round piece of bread
+1|hug|🤗|To hold someone tight with your arms
+1|mug|☕|A big cup for drinking hot chocolate
+1|nut|🥜|A hard-shelled seed that squirrels like to eat
+1|bug|🐞|A small insect like a ladybird
+1|tub|🛁|You take a bath in this
+1|cub|🐻|A baby bear
+1|hut|🛖|A small simple house
+1|cut|✂️|To divide with scissors
+1|run|🏃|To move fast with your feet
+1|bee|🐝|A flying insect that makes honey
+1|cow|🐮|A farm animal that gives us milk
+1|owl|🦉|A bird that is awake at night
+1|yam|🍠|An orange vegetable like a sweet potato
+1|pie|🥧|A baked snack with fruit inside
+1|toe|🦶|One of the five parts at the end of your foot
+1|arm|💪|The part of your body from shoulder to hand
+1|ear|👂|The part you hear with
+1|eye|👁️|The part you see with
+1|lip|👄|The soft edge of your mouth
+1|paw|🐾|The furry foot of a dog or cat
+1|fly|🪰|An insect with wings that buzz
+1|sky|🌤️|The blue space above where clouds float
+1|ice|🧊|Frozen water
+1|nap|😴|A short sleep
+1|oak|🌳|A big tree that grows acorns
+1|rib|🥩|A bone of meat you eat
+1|sad|😢|Not happy
+1|joy|😄|A very happy feeling
+1|bow|🎀|A ribbon knot for your hair
+1|egg|🥚|A chicken lays one of these
+1|fur|🦝|Soft hair that covers an animal
+1|gym|🤸|A place to exercise
+1|hay|🌾|Dried grass that cows eat
+1|lid|🫙|The cover of a jar
+1|man|👨|An adult male person
+1|oat|🥣|A healthy breakfast grain
+1|pea|🫛|A small round green vegetable
+1|tap|🚰|You turn this to get water
+1|rat|🐀|A rodent with a long tail
+1|sea|🌊|The salty water of the ocean
+1|saw|🪚|A tool with teeth for cutting wood
+1|ski|⛷️|A long piece for sliding on snow
+1|tea|🍵|A warm drink made from leaves
+1|toy|🧸|Something you play with
+1|wag|🐕|To move a dog tail about
+1|zoo|🦁|A place with many animals
+1|cry|😭|To let tears from your eyes
+1|eat|🍽️|To chew and swallow food
+1|gas|⛽|Fuel that machines drink
+1|ill|🤒|Not well
+1|ram|🐏|A male sheep with curly horns
+1|vet|🩺|An animal doctor
+1|nod|🙂|To move your head up and down
+1|sew|🪡|To join cloth with needle and thread
+1|yak|🦬|A large hairy animal of cold mountains
+1|dot|🔴|A small round mark
+1|mow|🚜|To cut grass with a machine
+1|zip|🤐|To close with a fastener; to keep quiet fast
+1|gem|💎|A shiny precious stone
+2|fish|🐟|An animal with fins that lives in water
+2|bird|🐦|An animal with feathers and wings
+2|tree|🌳|A tall plant with a trunk
+2|frog|🐸|A green animal that jumps and says ribbit
+2|duck|🦆|A bird that swims and says quack
+2|ship|🚢|A big boat that sails the sea
+2|star|⭐|A bright point of light in the night sky
+2|moon|🌙|The bright shape in the night sky
+2|road|🛣️|Cars drive on this
+2|hand|✋|You write with these
+2|foot|🦶|You walk with these
+2|book|📖|You read the pages of this
+2|milk|🥛|A white drink from cows
+2|door|🚪|You open and close this
+2|cake|🎂|A sweet treat for birthdays
+2|ball|⚽|You kick and throw this
+2|rain|🌧️|Water falling from the sky
+2|snow|❄️|White frozen flakes from the sky
+2|wind|💨|Moving air you can feel
+2|leaf|🍃|A flat green part of a tree
+2|nest|🪹|A home where birds lay eggs
+2|worm|🪱|A thin wiggly animal in the soil
+2|bear|🐻|A big furry wild animal
+2|lion|🦁|The king of the jungle
+2|wolf|🐺|A wild cousin of the dog
+2|deer|🦌|A shy forest animal with antlers
+2|goat|🐐|A farm animal that loves to climb rocks
+2|crab|🦀|A sea animal with big pincers
+2|seal|🦭|A shiny sea animal that claps its flippers
+2|corn|🌽|Yellow kernels growing on a cob
+2|soup|🍜|A warm liquid food you eat with a spoon
+2|rice|🍚|Small white grains you eat with curry
+2|pear|🍐|A sweet fruit that is fat at the bottom
+2|kiwi|🥝|A fruit with fuzzy skin and green inside
+2|drum|🥁|You hit this with sticks
+2|bell|🔔|It rings when you pull it
+2|ring|💍|A circle you wear on your finger
+2|king|🤴|A man who rules a country
+2|farm|🚜|A place with animals and crops
+2|park|🏞️|A green place to play
+2|shop|🏪|A place where you buy things
+2|bank|🏦|A place that keeps money safe
+2|home|🏠|The place where your family lives
+2|room|🛏️|A part of a house with four walls
+2|wall|🧱|A side of a building
+2|gift|🎁|Something to give on a birthday
+2|card|💌|A note with a picture for wishes
+2|game|🎮|You play this for fun
+2|doll|🪆|A toy that looks like a person
+2|kite|🪁|A toy that flies on a string
+2|bike|🚲|It has two wheels and pedals
+2|taxi|🚕|A car you pay to ride in
+2|boat|⛵|It floats on the water
+2|pool|🏊|You swim in this
+2|swim|🏊|To move your body through water
+2|jump|🤸|To push off the ground into the air
+2|walk|🚶|To move with your feet, slowly
+2|sing|🎤|To make music with your voice
+2|read|📚|To get meaning from words
+2|draw|🖍️|To make pictures with a pen
+2|cold|🥶|The opposite of hot
+2|dark|🌑|When there is little or no light
+2|week|📅|Seven days make one of these
+2|dove|🕊️|A gentle white bird
+2|wasp|🐝|An insect that can sting
+2|moth|🦋|An insect active at night, like a butterfly cousin
+2|crow|🐦‍⬛|A shiny black bird
+2|sock|🧦|You wear this on your foot before your shoe
+2|shoe|👟|You wear this on your foot
+2|coat|🧥|A warm jacket for cold weather
+2|boot|🥾|A tall shoe for rain or snow
+2|sand|🏖️|Soft grains at the beach you build with
+2|rock|🪨|A hard stone
+2|seed|🌱|A tiny thing that grows into a plant
+2|wave|🌊|Water that rolls onto the shore
+2|wing|🕊️|An animal part for flying
+2|tail|🦎|The back part of an animal body
+2|beak|🐧|A bird hard mouth part
+2|horn|📯|An animal growth on its head, or an instrument
+2|food|🍔|Something you eat when hungry
+2|fork|🍴|You eat with this and a spoon
+2|dish|🍽️|A plate you eat from and wash
+2|bowl|🥣|A round deep dish for soup
+2|lamp|💡|It gives light in a room
+2|coin|🪙|A piece of metal money
+2|nose|👃|The part you smell with
+2|hair|💇|What grows on your head
+2|rose|🌹|A red flower with thorns
+2|lake|🏞️|A big pool of water with land around it
+2|path|🛤️|A thin road for walking
+2|clap|👏|To hit your hands together for fun
+2|skip|🤸|To hop along on one foot
+2|toss|⚾|To throw something gently
+2|help|🙌|To do something for someone who needs you
+2|open|🗝️|Not closed
+2|look|👀|To use your eyes
+2|hare|🐇|A fast wild animal with long ears
+2|swan|🦢|A big white water bird with a long neck
+2|plum|🟣|A small purple fruit with a stone inside
+2|soap|🧼|You wash your hands with this
+3|apple|🍎|A crunchy fruit that grows on trees
+3|house|🏠|A building where people live
+3|mouse|🐭|A tiny animal with a long tail
+3|water|💧|You drink this every day
+3|green|💚|The colour of grass
+3|chair|🪑|You sit on this
+3|train|🚂|It runs on rails
+3|horse|🐴|An animal you can ride
+3|tiger|🐯|A big orange cat with stripes
+3|whale|🐋|The biggest animal in the sea
+3|sheep|🐑|A fluffy animal that gives us wool
+3|lunch|🥪|The meal you eat in the middle of the day
+3|honey|🍯|A sweet food that bees make
+3|pasta|🍝|Food like spaghetti and macaroni
+3|dance|💃|To move your body to music
+3|shark|🦈|A big fish with a fin and sharp teeth
+3|beach|🏖️|A sandy place by the sea
+3|crown|👑|A golden hat for a king or queen
+3|storm|⛈️|Weather with heavy rain and loud thunder
+3|earth|🌍|Our planet with oceans and land
+3|plant|🌱|A living thing that grows in soil
+3|grape|🍇|A small round fruit that grows in bunches
+3|lemon|🍋|A sour yellow fruit
+3|melon|🍈|A big sweet fruit with juicy flesh
+3|peach|🍑|A soft fuzzy fruit with a stone inside
+3|berry|🍓|A small juicy fruit like a strawberry
+3|mango|🥭|A sweet tropical fruit with a big stone
+3|spoon|🥄|You eat cereal with this
+3|plate|🍽️|Food sits on this when you eat
+3|glass|🥛|You drink from this
+3|towel|🛁|You dry your hands with this
+3|brush|🪥|You use this on your teeth or hair
+3|shirt|👕|Clothes for your top half
+3|dress|👗|A one-piece clothes for girls
+3|pants|👖|Clothes for your legs
+3|jeans|👖|Strong blue clothes for your legs
+3|laugh|😂|To make ha-ha sounds when happy
+3|smile|😊|A happy face with your mouth
+3|night|🌃|The dark time when you sleep
+3|write|✏️|To make letters and words on paper
+3|fruit|🍇|Apples and bananas are examples
+3|candy|🍬|A small sweet treat
+3|party|🎉|A fun celebration with friends
+3|music|🎵|Sounds you sing or play
+3|robot|🤖|A machine that can do jobs
+3|plane|✈️|It flies in the sky
+3|truck|🚚|A big vehicle for heavy loads
+3|goose|🪿|A big bird that says honk
+3|eagle|🦅|A big bird with strong wings
+3|cloud|☁️|A white fluffy shape in the sky
+3|bread|🍞|You make sandwiches with this
+3|snake|🐍|A scaly animal with no legs
+3|glove|🧤|Clothes for your hand
+3|river|🏞️|Water that flows to the sea
+3|ocean|🌊|A very big sea
+3|field|🌾|An open piece of grassy land
+3|sunny|☀️|A day full of sun
+3|light|💡|What helps you see
+3|snack|🍿|A small food you eat between meals
+3|juice|🧃|A drink made from fruit
+3|salad|🥗|A cold dish of mixed vegetables
+3|pizza|🍕|An Italian food with cheese on top
+3|donut|🍩|A sweet ring-shaped cake
+3|class|🏫|A group of pupils learning together
+3|paper|📄|You write on this
+3|ruler|📏|A tool for drawing straight lines
+3|table|🛋️|Furniture you eat or put things on
+3|floor|🧹|The surface you walk on in a room
+3|teddy|🧸|A soft toy bear
+3|story|📖|A tale with a beginning and an end
+3|video|📺|Something you watch on a screen
+3|photo|📷|A picture taken with a camera
+3|happy|😄|A glad feeling
+3|angry|😠|A very cross feeling
+3|tired|🥱|How you feel when you need sleep
+3|funny|😂|Something that makes you laugh
+3|puppy|🐶|A baby dog
+3|bunny|🐰|A small animal with long ears that hops
+3|drink|🥤|To swallow liquid
+3|sweet|🍭|Having the taste of sugar
+3|clean|🧼|To take dirt away
+3|piano|🎹|A big instrument with black and white keys
+3|flute|🎶|An instrument you blow across
+3|sport|⚽|An active game like football
+3|climb|🧗|To go up using hands and feet
+3|throw|⚾|To send something through the air with your hand
+3|catch|🤲|To hold something that is thrown
+3|close|🚪|To shut something
+3|phone|☎️|You talk to people on this
+3|watch|⌚|You wear this on your wrist to see the time
+3|money|💵|You pay for things with this
+3|month|📅|June or July; about four weeks
+3|today|📆|The day right now
+3|grass|🌿|The green carpet of a park
+3|stone|🪨|A hard mineral from the ground
+3|stick|🪵|A thin piece of a tree
+3|petal|🌸|The colourful part of a flower
+3|snail|🐌|An animal that crawls with a shell on its back
+3|windy|🌬️|A day with lots of wind
+3|snowy|❄️|A day with lots of snow
+4|animal|🐾|A living creature like a dog or bird
+4|orange|🍊|A citrus fruit or a colour
+4|banana|🍌|A long yellow fruit monkeys like
+4|monkey|🐒|An animal that swings in trees
+4|donkey|🐴|An animal like a horse with long ears
+4|flower|🌸|A pretty part of a plant
+4|garden|🌷|A piece of land where plants grow
+4|carrot|🥕|An orange vegetable rabbits like
+4|potato|🥔|A starchy vegetable you can fry
+4|tomato|🍅|A red fruit used in sauce
+4|cheese|🧀|Yellow food that mice like
+4|butter|🧈|Soft food you spread on toast
+4|cereal|🥣|Breakfast food you eat with milk
+4|cookie|🍪|A sweet baked cake
+4|dinner|🍽️|The big meal in the day
+4|hungry|🍽️|How you feel when you need food
+4|scared|😨|How you feel when you are afraid
+4|kitten|🐱|A baby cat
+4|rabbit|🐰|An animal with long ears that hops
+4|family|👪|Mothers, fathers and children together
+4|mother|👩|A woman with children
+4|father|👨|A man with children
+4|sister|👧|A girl with the same parents as you
+4|pillow|🛏️|A soft thing you put your head on
+4|window|🪟|Glass in a wall you look through
+4|pencil|✏️|You write with this and sharpen it
+4|eraser|🧽|You rub out pencil marks with this
+4|crayon|🖍️|A coloured stick for drawing
+4|guitar|🎸|An instrument with strings you play
+4|purple|💜|The colour of grapes
+4|bridge|🌉|A way to cross a river or road
+4|button|🔘|You press this on a remote control
+4|candle|🕯️|A wax light with a wick
+4|castle|🏰|A big old house for a king or queen
+4|carpet|🧶|A soft covering for the floor
+4|cherry|🍒|A small red fruit with a stone
+4|circle|⭕|A perfectly round shape
+4|clever|🧠|Another word for smart
+4|corner|📐|Where two walls meet
+4|cousin|🧒|A child of your aunt or uncle
+4|dragon|🐉|A story creature that blows fire
+4|desert|🏜️|A dry hot sandy place
+4|doctor|🩺|A person who helps when you are ill
+4|engine|🚂|The part that makes a car go
+4|farmer|👨‍🌾|A person who grows food
+4|finger|☝️|The part of your hand for pointing
+4|forest|🌲|A big area full of trees
+4|fridge|🧊|It keeps your food cold
+4|hammer|🔨|A tool for hitting nails
+4|jacket|🧥|Warm clothes for your top half
+4|letter|✉️|A B C or a message you post
+4|magnet|🧲|It makes metal things stick
+4|market|🛒|A place to buy food
+4|mitten|🧤|Warm gloves with one space for the thumb
+4|napkin|🧻|A cloth you use at the table
+4|nephew|👦|A son of your brother or sister
+4|noodle|🍜|Long thin food like spaghetti
+4|parade|🎉|People marching in the street with music
+4|parent|👪|A mother or a father
+4|peanut|🥜|A small nut that grows underground
+4|pepper|🫑|A crunchy vegetable like a bell pepper
+4|pickle|🥒|A sour green snack
+4|picnic|🧺|A meal you eat outside
+4|planet|🪐|The Earth and other balls of rock in space
+4|police|👮|An officer who keeps people safe
+4|pocket|👖|A small bag on your clothes
+4|puzzle|🧩|A game with pieces you fit together
+4|rescue|🛟|To save someone from danger
+4|rocket|🚀|It flies out into space
+4|school|🏫|A place where you go to learn
+4|shadow|👤|A dark shape when you block the light
+4|shower|🚿|You stand under this to get clean
+4|silver|🥈|A shiny grey metal
+4|sledge|🛷|You slide down snow on this
+4|spider|🕷️|An animal with eight legs that spins webs
+4|sponge|🧽|A soft thing for washing dishes
+4|square|🟦|A shape with four equal sides
+4|street|🏙️|A road in town with houses
+4|summer|☀️|The hottest season of the year
+4|sunset|🌇|The time when the sun goes down
+4|supper|🍽️|An evening meal
+4|tissue|🤧|A soft paper for blowing your nose
+4|tongue|👅|The soft part in your mouth you taste with
+4|travel|✈️|To go to faraway places
+4|valley|🏞️|Low land between hills
+4|violin|🎻|An instrument you play with a bow
+4|wallet|👛|You keep money in this
+4|winter|⛄|The cold season with snow
+4|yellow|💛|The colour of the sun and bananas
+4|yogurt|🍶|A sweet milky food with fruit
+4|bottle|🍼|You keep drinks in this
+4|bucket|🪣|You carry water in this
+4|camera|📷|You take photos with this
+4|friend|🤝|A person you like to be with
+4|muffin|🧁|A small round cake
+4|island|🏝️|Land with water all around it
+4|ribbon|🎀|A long strip for hair or presents
+4|ticket|🎟️|It lets you on a bus or train
+4|turtle|🐢|An animal with a hard shell who moves slowly
+4|vacuum|🧹|A machine that cleans the floor
+5|peacock|🦚|A bird with beautiful fan-shaped tail feathers
+5|sausage|🌭|A curved meat food in a bun
+5|bedroom|🛏️|A room in a house with a bed in it
+5|teacher|👩‍🏫|A person who helps you learn
+5|student|🎒|A person who goes to school
+5|kitchen|🍳|A room where you cook food
+5|blanket|🛏️|A warm cover for bed
+5|picture|🖼️|Something you draw or take a photo of
+5|brother|👦|A boy with the same parents as you
+5|granola|🥣|A breakfast food of oats and honey
+5|custard|🍮|A soft sweet creamy food
+5|popcorn|🍿|Salty puffed corn for watching films
+5|pumpkin|🎃|A big orange vegetable for soup
+5|present|🎁|Something you give for a birthday
+5|bedtime|🌙|The time just before going to sleep
+5|battery|🔋|It gives power to toys
+5|stomach|🤢|The part of your body for food
+5|journey|🧳|A long trip somewhere
+5|lantern|🏮|A lamp you can carry
+5|holiday|🏖️|A time when you rest from work or school
+5|grocery|🛒|Food and things you buy at a shop
+5|vitamin|💊|A health thing that helps you stay strong
+5|octopus|🐙|A sea animal with eight arms
+5|sardine|🐟|A small silver fish in a can
+5|shampoo|🧴|A soapy wash for your hair
+5|silence|🤫|The absence of any noise
+5|tourist|📸|A person who visits for fun
+5|traffic|🚦|Cars and buses on the road
+5|weather|⛅|Sun, rain, wind and clouds
+5|evening|🌆|The end of the day
+5|monster|👾|A scary make-believe creature
+5|sneaker|👟|A shoe you wear for sports
+5|sticker|⭐|A sticky thing you peel off
+5|sweater|🧶|Warm knitted clothes for the top half
+5|pancake|🥞|A flat cake you fry for breakfast
+5|village|🏘️|A small place where people live
+5|chicken|🐔|A farm bird or the meat you eat
+5|giraffe|🦒|A tall animal with a long neck and spots
+5|avocado|🥑|A green fruit on toast
+5|bandage|🩹|A strip you put over a cut
+5|bicycle|🚲|Something with two wheels you pedal
+5|biscuit|🍪|A small sweet baked cake
+5|cabbage|🥬|A round green vegetable
+5|chimney|🏭|A pipe where smoke goes out
+5|coconut|🥥|A hard brown fruit from a palm tree
+5|compass|🧭|A tool that shows you north
+5|concert|🎶|A live music show
+5|cottage|🏡|A small cosy house
+5|crystal|💎|A shiny mineral like a magic stone
+5|cupcake|🧁|A small cake in a soft case
+5|dessert|🍨|Sweet food after your meal
+5|earring|💍|Jewellery you wear on your ear
+5|feather|🪶|What covers a bird body
+5|forever|♾️|For all time
+5|glacier|🏔️|A slow river of ice in mountains
+5|gorilla|🦍|A big strong ape
+5|hamster|🐹|A small furry pet that runs in a wheel
+5|history|📜|The study of the past
+5|kingdom|🏰|A land ruled by a king or queen
+5|laundry|🧺|Clothes that you wash
+5|lullaby|🎵|A soft song to make a baby sleep
+5|mailbox|📮|A box where letters are delivered
+5|mammoth|🦣|A shaggy animal from long ago like an elephant
+5|mansion|🏰|A very big house
+5|monitor|🖥️|A screen for a computer
+5|oatmeal|🥣|A warm breakfast food made from oats
+5|ostrich|🪶|A big bird that runs but cannot fly
+5|outdoor|🏕️|In the open air
+5|pelican|🦤|A bird with a big pouch under its beak
+5|penguin|🐧|A black and white bird that swims
+5|plastic|🧴|The material most toys are made from
+5|pretzel|🥨|A salty twisted snack
+5|printer|🖨️|A machine that puts words on paper
+5|pyramid|🔺|A tall Egyptian tomb with four sides
+5|rainbow|🌈|A colourful arc in the sky after rain
+5|science|🔬|The study of the world how it works
+5|seafood|🦞|Fish and other creatures from the sea
+5|sharpen|✏️|To make a pencil point new again
+5|snowman|⛄|A figure made of snow
+5|stadium|🏟️|A big place for sports matches
+5|sunrise|🌅|When the sun comes up
+5|swimmer|🏊|A person who swims
+5|thirsty|🥤|How you feel when you need a drink
+5|toaster|🍞|A machine that browns bread
+5|tractor|🚜|A strong vehicle that pulls farm machines
+5|trumpet|🎺|A shiny brass instrument
+5|unicorn|🦄|A horse with one magic horn
+5|vampire|🧛|A story creature afraid of garlic
+5|vanilla|🍦|A sweet flavour ice cream comes in
+5|volcano|🌋|A mountain that bubbles out lava
+5|balcony|🏢|A platform you stand on outside
+5|airport|✈️|A place where planes take off
+5|theater|🎬|A place to watch plays or films
+5|cricket|🦗|An insect that sings in the fields
+5|octagon|🔶|A shape with eight sides
+5|diamond|💎|A very hard sparkling stone
+5|balloon|🎈|A rubber toy you blow up with air
+5|freeway|🛣️|A fast road for many cars
+5|gallery|🖼️|A place to see art
+5|cushion|🛋️|A soft pad you sit or lie on

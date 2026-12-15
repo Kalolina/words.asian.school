@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Vocabulary Words</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔤</text></svg>">
+  <link rel="stylesheet" href="/css/style.css?v=14">
+</head>
+<body class="embedded">
+  <div class="activity-wrapper" id="app">
+    <!-- Loading state -->
+    <div class="screen" id="screen-loading">
+      <p class="loader-text">Loading…</p>
+    </div>
+
+    <!-- Start screen -->
+    <div class="screen hidden" id="screen-start">
+      <div class="start-card">
+        <h1 id="activity-title" class="activity-title"></h1>
+        <p id="activity-description" class="activity-description"></p>
+        <div class="level-picker" id="level-picker" aria-label="Choose a level"></div>
+        <button class="btn btn-primary btn-large" id="btn-start">▶&nbsp; Play</button>
+      </div>
+    </div>
+
+    <!-- Game screen -->
+    <div class="screen hidden" id="screen-game">
+      <header class="game-header">
+        <div class="progress-label" id="progress-label">Word 1 / 12</div>
+        <div class="score" id="score">⭐ 0</div>
+      </header>
+
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+      <main class="game-area">
+        <div class="word-card" id="word-card">
+          <div class="word-emoji" id="word-emoji">❓</div>
+          <div class="word-solved hidden" id="word-solved"></div>
+          <div class="word-thai hidden" id="word-thai"></div>
+          <div class="word-hint" id="word-hint"></div>
+          <div class="speak-row">
+            <button class="btn speak-btn" id="btn-speak" title="Listen to the sentence">
+              <span class="speak-icon">🔊</span> Listen
+            </button>
+            <select class="speed-select" id="voice-select" title="Voice">
+              <option value="">🎙 Voice…</option>
+            </select>
+            <label class="speed-label" for="speed-select">Speed</label>
+            <select class="speed-select" id="speed-select" title="Speech speed">
+              <option value="0.5">0.5×</option>
+              <option value="0.65">0.65×</option>
+              <option value="0.8" selected>0.8×</option>
+              <option value="1">1×</option>
+              <option value="1.3">1.3×</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="answer-row" id="answer-row" aria-label="Answer slots"></div>
+
+        <div class="tray" id="tray" aria-label="Letter tiles"></div>
+
+        <div class="controls" id="game-controls">
+          <button class="btn btn-ghost" id="btn-hint">💡 Hint (−5)</button>
+          <button class="btn btn-ghost" id="btn-clear">↺ Clear</button>
+          <button class="btn btn-ghost" id="btn-skip">⏭ Skip</button>
+          <button class="btn btn-primary" id="btn-check" disabled>Check</button>
+        </div>
+        <div class="controls hidden" id="post-controls">
+          <button class="btn speak-btn" id="btn-word" title="Play the word again">🔊 Word</button>
+          <button class="btn speak-btn thai-btn hidden" id="btn-thai" title="ฟังคำแปลภาษาไทย">
+            🇹🇭 Thai<span class="thai-tooltip" id="thai-tooltip" role="tooltip"></span>
+          </button>
+          <button class="btn btn-ghost" id="btn-back" title="Review the previous word">← Back</button>
+          <button class="btn btn-primary" id="btn-next">Next →</button>
+        </div>
+        <p class="keyboard-hint">…or type on your keyboard. Press Enter to check / next. Tip: click an empty box first, then click letters.</p>
+      </main>
+    </div>
+
+    <!-- Results screen -->
+    <div class="screen hidden" id="screen-results">
+      <div class="start-card">
+        <h1 class="activity-title">Well done! 🎉</h1>
+        <p class="result-stars" id="result-stars"></p>
+        <p class="result-score" id="result-score"></p>
+        <button class="btn btn-primary btn-large" id="btn-restart">↺&nbsp; Play again</button>
+      </div>
+    </div>
+
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+    <footer class="embed-footer">
+      <a class="footer-link" href="/words.html" title="All words and definitions per level">📚 Word List &amp; Definitions</a>
+      <span class="footer-sep">·</span>
+      <span id="footer-count"></span>
+    </footer>
+  </div>
+
+  <script type="module" src="/js/main.js?v=14"></script>
+</body>
+</html>
