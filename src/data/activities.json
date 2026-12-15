@@ -75,8 +75,8 @@
         "emoji": "🎀",
         "hint": "A ribbon knot for your hair",
         "thai": {
-          "word": "ริบบิ้น",
-          "desc": "ริบบิ้นผูกผม"
+          "word": "โบว์",
+          "desc": "โบว์สำหรับผูกผม"
         }
       },
       {
@@ -94,7 +94,7 @@
         "hint": "A small insect like a ladybird",
         "thai": {
           "word": "แมลง",
-          "desc": "สัตว์ตัวเล็ก ๆ"
+          "desc": "แมลงตัวเล็ก ๆ"
         }
       },
       {
@@ -336,7 +336,7 @@
         "emoji": "🌾",
         "hint": "Dried grass that cows eat",
         "thai": {
-          "word": "ฟอน",
+          "word": "หญ้าแห้ง",
           "desc": "อาหารที่วัวกิน"
         }
       },
@@ -813,8 +813,8 @@
         "emoji": "🛁",
         "hint": "You take a bath in this",
         "thai": {
-          "word": "ถังอาบน้ำ",
-          "desc": "ไว้แช่อาบน้ำ"
+          "word": "อ่างอาบน้ำ",
+          "desc": "อ่างที่ใช้แช่อาบน้ำ"
         }
       },
       {
@@ -840,7 +840,7 @@
         "emoji": "🐕",
         "hint": "To move a dog tail about",
         "thai": {
-          "word": "ส่าย",
+          "word": "กระดิกหาง",
           "desc": "ขยับหางสุนัขไปมา"
         }
       },
@@ -849,7 +849,7 @@
         "emoji": "🕸️",
         "hint": "A spider makes one of these",
         "thai": {
-          "word": "ผัง",
+          "word": "ใยแมงมุม",
           "desc": "สิ่งที่แมงมุมถักไว้"
         }
       },
@@ -876,8 +876,8 @@
         "emoji": "🦬",
         "hint": "A large hairy animal of cold mountains",
         "thai": {
-          "word": "กะว่าว",
-          "desc": "สัตว์ขนหนาอยู่ในภูเขาหนาว"
+          "word": "จามรี",
+          "desc": "สัตว์ขนหนาอยู่ตามภูเขาที่หนาวเย็น"
         }
       },
       {
@@ -1335,8 +1335,8 @@
         "emoji": "🥝",
         "hint": "A fruit with fuzzy skin and green inside",
         "thai": {
-          "word": "คิวบิ",
-          "desc": "ผลไม้ที่มีหนังขรุขระและสีเขียวข้างใน"
+          "word": "กีวี",
+          "desc": "ผลไม้ผิวสีน้ำตาลหยาบ เนื้อสีเขียว"
         }
       },
       {
@@ -1353,7 +1353,7 @@
         "emoji": "💡",
         "hint": "It gives light in a room",
         "thai": {
-          "word": "ตะเกียง",
+          "word": "โคมไฟ",
           "desc": "สิ่งที่ให้แสงสว่างในห้อง"
         }
       },
@@ -1479,8 +1479,8 @@
         "emoji": "🏊",
         "hint": "You swim in this",
         "thai": {
-          "word": "สระน้ำ",
-          "desc": "ที่น้ำลึกสำหรับว่ายน้ำ"
+          "word": "สระว่ายน้ำ",
+          "desc": "ที่สำหรับว่ายน้ำ"
         }
       },
       {
@@ -1749,8 +1749,8 @@
         "emoji": "🐝",
         "hint": "An insect that can sting",
         "thai": {
-          "word": "ต่อ",
-          "desc": "แมลงตัวเล็กที่มีเขี้ยวและต่อยได้"
+          "word": "ตัวต่อ",
+          "desc": "แมลงตัวเล็กที่ต่อยได้"
         }
       },
       {
@@ -3819,8 +3819,8 @@
         "emoji": "🍮",
         "hint": "A soft sweet creamy food",
         "thai": {
-          "word": "ครีมเค้ก",
-          "desc": "อาหารหวานนุ่มๆ ครีมมี่ๆ"
+          "word": "คัสตาร์ด",
+          "desc": "ของหวานนุ่มทำจากไข่และนม"
         }
       },
       {
@@ -3900,8 +3900,8 @@
         "emoji": "🦒",
         "hint": "A tall animal with a long neck and spots",
         "thai": {
-          "word": "จิราฟ",
-          "desc": "สัตว์สูงที่มีคอยาวและจุดกระจายทั่วตัว"
+          "word": "ยีราฟ",
+          "desc": "สัตว์สูงที่มีคอยาวและมีจุดบนตัว"
         }
       },
       {
@@ -4008,8 +4008,8 @@
         "emoji": "🧺",
         "hint": "Clothes that you wash",
         "thai": {
-          "word": "ผ้าซักผ้า",
-          "desc": "ผ้าที่เราซักให้สะอาด"
+          "word": "การซักผ้า",
+          "desc": "เสื้อผ้าที่เราซักให้สะอาด"
         }
       },
       {
@@ -4035,8 +4035,8 @@
         "emoji": "🦣",
         "hint": "A shaggy animal from long ago like an elephant",
         "thai": {
-          "word": "สัตว์ยักษ์",
-          "desc": "สัตว์ตัวใหญ่โตเหมือนช้างที่มีขนฟูในอดีต"
+          "word": "แมมมอธ",
+          "desc": "สัตว์เหมือนช้างที่มีขนหนา ใช้ชีวิตมานานมากแล้วและได้หายไปจากโลก"
         }
       },
       {
@@ -4305,8 +4305,8 @@
         "emoji": "⛄",
         "hint": "A figure made of snow",
         "thai": {
-          "word": "หิมะแมน",
-          "desc": "หิมะแมนคือหุ่นหิมะที่เด็กๆ สร้างจากหิมะ"
+          "word": "หุ่นหิมะ",
+          "desc": "หุ่นที่เด็กๆ สร้างจากหิมะ"
         }
       },
       {
