@@ -2,13 +2,17 @@
 :root {
   --brand-blue: #1a73c7;
   --brand-blue-dark: #145c9e;
-  --ww-green: #58b447;
-  --ww-green-dark: #47953a;
-  --ww-yellow: #ffc42e;
-  --ww-red: #e8503a;
-  --bg: linear-gradient(160deg, #2aa198 0%, #1a73c7 100%);
+  --brand-green: #58b447;
+  --brand-green-dark: #47953a;
+  --brand-yellow: #ffc42e;
+  --brand-red: #e8503a;
+  /* #1c8278 (not a lighter teal) keeps white body text >= 4.5:1 (AA). */
+  --bg: linear-gradient(160deg, #1c8278 0%, #1a73c7 100%);
   --tile: #ffffff;
   --tile-shadow: rgba(0, 0, 0, 0.25);
+  /* Declare dual-scheme support so mobile browsers don't force-darken
+     the page (that caused white-on-yellow buttons in dark mode). */
+  color-scheme: light dark;
   font-size: 16px;
 }
 
@@ -89,9 +93,9 @@ html, body {
 }
 .level-btn:hover { transform: translateY(-2px); }
 .level-btn.selected {
-  background: var(--ww-yellow);
-  border-color: var(--ww-yellow);
-  color: #4a3800;
+  background: var(--brand-yellow);
+  border-color: var(--brand-yellow);
+  color: #111;
   box-shadow: 0 0 0 3px rgba(255, 196, 46, 0.4);
 }
 
@@ -116,7 +120,8 @@ html, body {
 .btn:active { transform: translateY(1px); box-shadow: none; }
 .btn:disabled { opacity: 0.45; cursor: default; transform: none; }
 
-.btn-primary { background: var(--ww-green); box-shadow: 0 4px 0 var(--ww-green-dark); }
+/* Dark text on the bright green keeps ~5:1 contrast (white was ~2.6:1). */
+.btn-primary { background: var(--brand-green); color: #10300a; box-shadow: 0 4px 0 var(--brand-green-dark); }
 .btn-primary:hover:not(:disabled) { background: #63c253; }
 .btn-large { font-size: 1.3rem; padding: 14px 44px; border-radius: 14px; }
 .btn-ghost { background: rgba(255, 255, 255, 0.18); }
@@ -146,7 +151,7 @@ html, body {
 .progress-fill {
   height: 100%;
   width: 0%;
-  background: var(--ww-yellow);
+  background: var(--brand-yellow);
   border-radius: 999px;
   transition: width 0.4s ease;
 }
@@ -168,7 +173,7 @@ html, body {
   font-size: clamp(1.4rem, 4vw, 2rem);
   font-weight: 800;
   letter-spacing: 6px;
-  color: var(--ww-yellow);
+  color: var(--brand-yellow);
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   animation: pop 0.35s ease;
 }
@@ -180,7 +185,7 @@ html, body {
 }
 
 .word-hint { margin-top: 8px; font-size: 1.05rem; opacity: 0.95; min-height: 1.4em; }
-.word-hint.revealed { color: var(--ww-yellow); font-weight: 700; }
+.word-hint.revealed { color: var(--brand-yellow); font-weight: 700; }
 
 /* ---------- Speak / speed ---------- */
 .speak-row {
@@ -201,8 +206,8 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--ww-yellow);
-  color: #4a3800;
+  background: var(--brand-yellow);
+  color: #111;
   box-shadow: 0 4px 0 #d19c14;
   font-size: 1rem;
 }
@@ -210,10 +215,11 @@ html, body {
 .speak-icon { font-size: 1.1rem; }
 
 /* ---------- Thai button + tooltip ---------- */
+/* Dark text on the pink keeps ~8:1 contrast (white was ~2.6:1). */
 .thai-btn {
   position: relative;
   background: #ff6f9c;
-  color: #fff;
+  color: #3d0e1e;
   box-shadow: 0 4px 0 #d94f7c;
 }
 .thai-btn:hover { background: #ff85ac; }
@@ -314,7 +320,7 @@ html, body {
 /* Hide only tiles that are "consumed" while sitting in the letter tray.
    Tiles inside an answer slot keep the .used class but must stay visible. */
 .tray .tile.used { visibility: hidden; }
-.tile.revealed { background: var(--ww-yellow); cursor: default; }
+.tile.revealed { background: var(--brand-yellow); cursor: default; }
 .tile.locked { cursor: default; }
 
 .slot {
@@ -328,17 +334,17 @@ html, body {
   background: rgba(255, 255, 255, 0.08);
   transition: border-color 0.15s ease, background 0.15s ease;
 }
-.slot.drag-over { border-color: var(--ww-yellow); background: rgba(255, 255, 255, 0.2); }
+.slot.drag-over { border-color: var(--brand-yellow); background: rgba(255, 255, 255, 0.2); }
 .slot.selected {
   border-style: solid;
-  border-color: var(--ww-yellow);
+  border-color: var(--brand-yellow);
   background: rgba(255, 196, 46, 0.28);
   box-shadow: 0 0 0 3px rgba(255, 196, 46, 0.45);
   animation: pulse 1s ease infinite;
 }
 .slot .tile { box-shadow: 0 3px 0 var(--tile-shadow); }
-.slot.correct { border-color: var(--ww-green); background: rgba(88, 180, 71, 0.35); }
-.slot.wrong { border-color: var(--ww-red); background: rgba(232, 80, 58, 0.35); animation: shake 0.4s; }
+.slot.correct { border-color: var(--brand-green); background: rgba(88, 180, 71, 0.35); }
+.slot.wrong { border-color: var(--brand-red); background: rgba(232, 80, 58, 0.35); animation: shake 0.4s; }
 
 .answer-row.correct .slot { border-style: solid; }
 .answer-row.wrong .slot { animation: shake 0.4s; }
@@ -463,9 +469,9 @@ body.words-page {
   transform: translateY(-1px);
 }
 .level-tab.selected {
-  background: var(--ww-yellow);
-  border-color: var(--ww-yellow);
-  color: #4a3800;
+  background: var(--brand-yellow);
+  border-color: var(--brand-yellow);
+  color: #111;
 }
 .level-tab-sub {
   font-size: 0.72rem;
@@ -485,6 +491,9 @@ body.words-page {
   padding: 9px 12px;
   font-size: 0.95rem;
   font-family: inherit;
+  /* Explicit in both themes: dark-on-white never depends on UA styles. */
+  background: #fff;
+  color: #243447;
 }
 .word-search {
   min-width: 220px;
@@ -598,4 +607,74 @@ body.words-page {
 @keyframes notice-fade {
   from { opacity: 0; transform: translateX(-50%) translateY(8px); }
   to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+/* ---------- Dark theme (system dark mode) ----------
+   The page is dual-scheme (see color-scheme above), so on dark devices we
+   control the look instead of letting the browser force-darken it. Every
+   interactive control gets an explicit, high-contrast treatment here. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: linear-gradient(160deg, #14656d 0%, #123c6e 100%);
+    --tile-shadow: rgba(0, 0, 0, 0.5);
+  }
+
+  /* Translucent buttons: stronger border so every control stays distinct
+     against the darker backdrop. */
+  .btn {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.24);
+  }
+  .btn-ghost { background: rgba(255, 255, 255, 0.18); }
+  .btn-primary {
+    border-color: transparent;
+    background: var(--brand-green);
+    color: #10300a;
+  }
+
+  .level-btn,
+  .level-tab {
+    border-color: rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.16);
+  }
+  .level-btn.selected,
+  .level-tab.selected {
+    border-color: var(--brand-yellow);
+    background: var(--brand-yellow);
+    color: #111; /* black on yellow — never white */
+  }
+
+  /* Colored action buttons keep their dark text (global rule); make sure
+     hover states stay legible too. */
+  .speak-btn { color: #111; }
+  .thai-btn { color: #3d0e1e; }
+
+  /* Cards & surfaces: slightly deeper so white text keeps contrast. */
+  .start-card,
+  .word-card {
+    background: rgba(10, 25, 40, 0.35);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  .score { background: rgba(0, 0, 0, 0.4); }
+
+  /* Words page cards stay light-on-dark: white card, dark text. */
+  body.words-page .word-card {
+    background: #f6f8fa;
+    color: #1c2733;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+  }
+  body.words-page .word-card-def { color: #3d4854; }
+  body.words-page .word-card-thai-desc { color: #5a6570; }
+  body.words-page .thai-word { color: #10457c; }
+
+  /* Form controls on the words page keep dark-on-white explicitly. */
+  .word-search,
+  .voice-select,
+  .speed-select {
+    background: #fff;
+    color: #243447;
+  }
+  .word-search::placeholder { color: #5f6b76; }
+
+  .embed-footer { background: rgba(0, 0, 0, 0.55); }
 }
