@@ -492,7 +492,7 @@
 5|airport|✈️|A place where planes take off
 5|theater|🎬|A place to watch plays or films
 5|cricket|🦗|An insect that sings in the fields
-5|octagon|🔶|A shape with eight sides
+5|octagon|🛑|A shape with eight sides
 5|diamond|💎|A very hard sparkling stone
 5|balloon|🎈|A rubber toy you blow up with air
 5|freeway|🛣️|A fast road for many cars
