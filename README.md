@@ -7,13 +7,13 @@ A local, dependency-light classroom spelling game: **"Spell the word"**
 
 ```bash
 npm install
-npm start          # http://localhost:8010
+npm start          # http://localhost:8011
 # or, with auto-reload:
 npm run dev
 ```
 
-The app listens on port **8010** by default. Change it with the `PORT`
-env var (e.g. `PORT=9000 npm start`).
+The app listens on port **8011** by default (matching production). Change
+it with the `PORT` env var (e.g. `PORT=9000 npm start`).
 
 ## Structure
 

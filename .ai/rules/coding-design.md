@@ -39,5 +39,5 @@ Project: local classroom spelling embed ("Spell the word" — CVC Words Practice
 - Node >= 20, ESM (`"type": "module"`), `const`/`let` only, no `var`.
 - Fail fast at startup: missing data files must throw immediately,
   not on first request.
-- Port via `PORT` env var, default `8010`.
+- Port via `PORT` env var, default `8011`.
 - Keep it dependency-light: only `express` as a runtime dependency.

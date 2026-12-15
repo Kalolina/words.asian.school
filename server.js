@@ -2,7 +2,7 @@ import { createApp } from './src/app.js';
 import { loadActivities } from './src/services/activities.js';
 import { connectTtsCache, closeTtsCache } from './src/services/tts-cache.js';
 
-const PORT = Number(process.env.PORT) || 8010;
+const PORT = Number(process.env.PORT) || 8011;
 
 // Fail fast: validate data at startup, not on first request.
 const activities = loadActivities();

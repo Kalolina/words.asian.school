@@ -7,7 +7,7 @@
 import puppeteer from 'puppeteer-core';
 import assert from 'node:assert/strict';
 
-const URL_APP = process.env.APP_URL || 'http://localhost:8010';
+const URL_APP = process.env.APP_URL || 'http://localhost:8011';
 
 const browser = await puppeteer.launch({
   executablePath: '/usr/bin/google-chrome',
