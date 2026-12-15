@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Runtime artifacts
+server.log
+server.pid
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db

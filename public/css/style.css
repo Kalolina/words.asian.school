@@ -1,7 +1,7 @@
-/* Wordwall-inspired "classroom" theme, recreated locally. */
+/* "Classroom" theme, recreated locally. */
 :root {
-  --ww-blue: #1a73c7;
-  --ww-blue-dark: #145c9e;
+  --brand-blue: #1a73c7;
+  --brand-blue-dark: #145c9e;
   --ww-green: #58b447;
   --ww-green-dark: #47953a;
   --ww-yellow: #ffc42e;
@@ -523,7 +523,7 @@ body.words-page {
 }
 .listen-mini {
   border: none;
-  background: var(--ww-blue);
+  background: var(--brand-blue);
   color: #fff;
   border-radius: 8px;
   padding: 5px 9px;
@@ -532,7 +532,7 @@ body.words-page {
   transition: background 0.15s, transform 0.1s;
 }
 .listen-mini:hover {
-  background: var(--ww-blue-dark);
+  background: var(--brand-blue-dark);
   transform: scale(1.05);
 }
 .word-card-def {
@@ -549,7 +549,7 @@ body.words-page {
 .thai-word {
   font-size: 1.05rem;
   font-weight: 700;
-  color: var(--ww-blue-dark);
+  color: var(--brand-blue-dark);
 }
 .word-card-thai-desc {
   margin-top: 2px;

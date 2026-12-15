@@ -1,19 +1,19 @@
-# wordwall-local
+# Spelling Practice — Local Embed
 
-A local, dependency-light recreation of the Wordwall **"Spell the word"**
-embed ([original reference](https://wordwall.net/embed/570b725764f241b1b24d56bbb1d3e9a9)):
-*CVC Words Practice P1-P3* — drag or type letters to spell the answer.
+A local, dependency-light classroom spelling game: **"Spell the word"**
+(*CVC Words Practice P1-P3*) — drag or type letters to spell the answer.
 
 ## Run
 
 ```bash
 npm install
-npm start          # http://localhost:3000
+npm start          # http://localhost:8010
 # or, with auto-reload:
 npm run dev
 ```
 
-Port can be changed with the `PORT` env var.
+The app listens on port **8010** by default. Change it with the `PORT`
+env var (e.g. `PORT=9000 npm start`).
 
 ## Structure
 
@@ -33,7 +33,7 @@ public/                       static frontend (vanilla ES modules)
 ## API
 
 - `GET /api/v1/activities` — list activities
-- `GET /api/v1/activities/:id` — full activity (id = 32-char embed hash)
+- `GET /api/v1/activities/:id` — full activity (id = 32-char hex hash)
 - `GET /api/v1/tts?q=<text>&tl=en` — TTS audio (natural English voice), Redis-cached
 - `GET /healthz` — liveness + cache status
 

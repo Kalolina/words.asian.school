@@ -7,7 +7,7 @@
 import puppeteer from 'puppeteer-core';
 import assert from 'node:assert/strict';
 
-const URL_APP = process.env.APP_URL || 'http://localhost:3000';
+const URL_APP = process.env.APP_URL || 'http://localhost:8010';
 
 const browser = await puppeteer.launch({
   executablePath: '/usr/bin/google-chrome',
@@ -86,8 +86,8 @@ try {
   console.log(`✓ second letter "${box2.letter}" stayed in its box`);
 
   // Screenshot for visual proof
-  await page.screenshot({ path: '/tmp/wordwall-game.png' });
-  console.log('  screenshot: /tmp/wordwall-game.png');
+  await page.screenshot({ path: '/tmp/spelling-game.png' });
+  console.log('  screenshot: /tmp/spelling-game.png');
 
   // ---- Full learning loop: solve a round, replay word, Next, Back review ----
   // Word list comes from the API so the test never goes stale.

@@ -1,5 +1,5 @@
 /**
- * "Spell the word" game (Wordwall template: spelling).
+ * "Spell the word" game (spelling template).
  * Pure state helpers at the top, DOM rendering below.
  */
 

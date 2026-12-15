@@ -92,7 +92,7 @@ async function fetchEdge(edgeVoice, text) {
 async function fetchGoogle(tl, text) {
   const url = `${GOOGLE}?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(text)}`;
   const res = await fetch(url, {
-    headers: { 'User-Agent': 'Mozilla/5.0 (wordwall-local tts-cache)' },
+    headers: { 'User-Agent': 'Mozilla/5.0 (spelling-practice-local tts-cache)' },
     signal: AbortSignal.timeout(10000),
   });
   if (!res.ok) throw new Error(`Google TTS ${res.status}`);

@@ -1,7 +1,7 @@
 {
-  "name": "wordwall-local",
+  "name": "spelling-practice-local",
   "version": "1.0.0",
-  "description": "Local recreation of Wordwall 'Spell the word' embed (CVC Words Practice P1-P3)",
+  "description": "Local 'Spell the word' classroom spelling game (CVC Words Practice P1-P3)",
   "main": "server.js",
   "type": "module",
   "scripts": {
