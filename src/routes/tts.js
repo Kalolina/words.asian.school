@@ -88,6 +88,21 @@ async function fetchEdge(edgeVoice, text) {
   }
 }
 
+/** Synthesize with edge-tts, retrying once: Microsoft occasionally 403s
+ * or times out transiently, and a retry almost always succeeds. */
+async function fetchEdgeRetry(edgeVoice, text, attempts = 2) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      return await fetchEdge(edgeVoice, text);
+    } catch (err) {
+      lastErr = err;
+      if (i + 1 < attempts) await new Promise((r) => setTimeout(r, 250 * (i + 1)));
+    }
+  }
+  throw lastErr;
+}
+
 /** Fetch one natural Google TTS voice. */
 async function fetchGoogle(tl, text) {
   const url = `${GOOGLE}?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(text)}`;
@@ -162,14 +177,23 @@ export function createTtsRouter() {
       return res.send(cached);
     }
 
-    // 2. Synthesize / fetch upstream.
+    // 2. Synthesize / fetch upstream. A valid request must never hard-fail:
+    // if the requested voice's source errors, fall back to the Google voice.
     let audio;
     try {
-      audio = voice
-        ? voice.source === 'edge'
-          ? await fetchEdge(voice.edge, text)
-          : await fetchGoogle(voice.tl ?? 'en', text)
-        : await fetchGoogle(tl, text);
+      if (voice) {
+        try {
+          audio =
+            voice.source === 'edge'
+              ? await fetchEdgeRetry(voice.edge, text)
+              : await fetchGoogle(voice.tl ?? 'en', text);
+        } catch (voiceErr) {
+          console.warn('[tts] voice source failed, using Google fallback:', voiceErr.message);
+          audio = await fetchGoogle('en', text);
+        }
+      } else {
+        audio = await fetchGoogle(tl, text);
+      }
     } catch (err) {
       console.warn('[tts] upstream failed:', err.message);
       return res

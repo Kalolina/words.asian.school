@@ -35,13 +35,37 @@ const storage = {
 // ---------- audio (same server TTS proxy as the game) ----------
 
 let audioEl = null;
+let playSeq = 0; // bumped per attempt; stale results are ignored
 
-function speak(text, params) {
+function ttsUrl(params) {
+  return '/api/v1/tts?' + new URLSearchParams(params);
+}
+
+function tryPlay(url) {
   audioEl?.pause();
-  audioEl = new Audio('/api/v1/tts?' + new URLSearchParams({ q: text, ...params }));
-  audioEl.play().catch(() => {
-    /* autoplay policy / transient failure — nothing to recover from here */
-  });
+  audioEl = new Audio(url);
+  return audioEl
+    .play()
+    .then(
+      () => true,
+      () => false // autoplay policy / load error (502, network, …)
+    );
+}
+
+async function speak(text, params, btn) {
+  const seq = ++playSeq;
+  let ok = await tryPlay(ttsUrl({ q: text, ...params }));
+  // Retry once through the Google voice: the server falls back to it when
+  // the selected neural voice's source is down. (tl= requests already use
+  // Google, so a retry there would be pointless.)
+  if (!ok && seq === playSeq && params.voice) {
+    ok = await tryPlay(ttsUrl({ q: text, tl: 'en' }));
+  }
+  if (!ok && seq === playSeq && btn) {
+    // Visible feedback so a failed word is never a silent no-op.
+    btn.classList.add('listen-error');
+    setTimeout(() => btn.classList.remove('listen-error'), 1500);
+  }
 }
 
 function currentVoice() {
@@ -88,7 +112,7 @@ function makeListenButton(text, params, label) {
   btn.className = 'listen-mini';
   btn.textContent = label;
   btn.setAttribute('aria-label', label);
-  btn.addEventListener('click', () => speak(text, params));
+  btn.addEventListener('click', () => speak(text, params, btn));
   return btn;
 }
 

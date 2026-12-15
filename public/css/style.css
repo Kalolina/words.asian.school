@@ -535,6 +535,15 @@ body.words-page {
   background: var(--brand-blue-dark);
   transform: scale(1.05);
 }
+.listen-mini.listen-error {
+  background: #c0392b;
+  animation: listen-shake 0.3s ease-in-out;
+}
+@keyframes listen-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  75% { transform: translateX(3px); }
+}
 .word-card-def {
   margin-top: 6px;
   font-size: 0.92rem;
