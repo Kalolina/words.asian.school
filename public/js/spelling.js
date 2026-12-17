@@ -165,9 +165,26 @@ const storage = {
   },
 };
 
+/**
+ * The one game instance currently wired to the DOM. main.js creates a fresh
+ * instance on every Play click (each level), so starting a new game MUST
+ * deactivate the previous one — otherwise stale listeners keep firing and
+ * old phrases/words get spoken on top of the new level's audio.
+ */
+let activeGame = null;
+
 export function createSpellingGame({ activity }) {
   const rounds = shuffle(activity.rounds).slice(0, activity.roundsPerGame ?? 12);
   const speech = createSpeech();
+
+  // Listener bookkeeping: every addEventListener goes through on(), so
+  // deactivate() can remove exactly what bind()/initVoiceControls() added.
+  const unbindFns = [];
+  let dead = false; // true once a newer game instance took over
+  const on = (target, type, handler) => {
+    target.addEventListener(type, handler);
+    unbindFns.push(() => target.removeEventListener(type, handler));
+  };
 
   const screens = {
     game: el('screen-game'),
@@ -501,7 +518,11 @@ export function createSpellingGame({ activity }) {
     } catch {
       voices = [];
     }
+    if (dead) return; // a newer level took over while we were fetching
     if (!voices.length) voices = [{ id: DEFAULT_VOICE, region: 'US', label: '🇺🇸 US · Female' }];
+
+    // Rebuild from scratch: a previous level's options must not linger.
+    select.innerHTML = '';
 
     const regions = [...new Set(voices.map((v) => v.region))];
     for (const region of regions) {
@@ -527,11 +548,11 @@ export function createSpellingGame({ activity }) {
     const previewVoice = () => {
       if (state.revealed) speakWord(state.currentWord);
     };
-    select.addEventListener('change', () => {
+    on(select, 'change', () => {
       storage.set('ww.voice', selectedVoice());
       previewVoice();
     });
-    el('speed-select').addEventListener('change', (e) => {
+    on(el('speed-select'), 'change', (e) => {
       storage.set('ww.rate', e.target.value);
       previewVoice();
     });
@@ -565,16 +586,12 @@ export function createSpellingGame({ activity }) {
   // ----- wiring (event delegation: no per-tile click listeners) -----
 
   function bind() {
-    // Start button: reset state and begin round 1.
-    el('btn-start').addEventListener('click', () => {
-      state.index = 0;
-      state.score = 0;
-      state.earned = 0;
-      renderRound();
-    });
+    // NOTE: deliberately no listener on #btn-start — the start screen is
+    // owned by main.js, which spawns a fresh instance per Play click.
+    // Binding it here would stack a handler from every previous level.
 
     // Letter tray: click = place into selected/first empty slot.
-    el('tray').addEventListener('click', (e) => {
+    on(el('tray'), 'click', (e) => {
       const tileEl = e.target.closest('.tile');
       if (!tileEl) return;
       const tileIndex = state.tiles.findIndex((t) => t.tileEl === tileEl);
@@ -582,23 +599,23 @@ export function createSpellingGame({ activity }) {
     });
 
     // Answer row: click empty slot = select; click filled = return letter.
-    el('answer-row').addEventListener('click', (e) => {
+    on(el('answer-row'), 'click', (e) => {
       const slotEl = e.target.closest('.slot');
       if (!slotEl) return;
       selectOrRemove(Number(slotEl.dataset.index));
     });
 
     // Drag & drop onto any empty slot.
-    el('answer-row').addEventListener('dragover', (e) => {
+    on(el('answer-row'), 'dragover', (e) => {
       const slotEl = e.target.closest('.slot');
       if (!slotEl) return;
       e.preventDefault();
       slotEl.classList.add('drag-over');
     });
-    el('answer-row').addEventListener('dragleave', (e) => {
+    on(el('answer-row'), 'dragleave', (e) => {
       e.target.closest('.slot')?.classList.remove('drag-over');
     });
-    el('answer-row').addEventListener('drop', (e) => {
+    on(el('answer-row'), 'drop', (e) => {
       const slotEl = e.target.closest('.slot');
       if (!slotEl) return;
       e.preventDefault();
@@ -607,18 +624,18 @@ export function createSpellingGame({ activity }) {
       placeTile(tileIndex, Number(slotEl.dataset.index));
     });
 
-    el('btn-check').addEventListener('click', check);
-    el('btn-clear').addEventListener('click', clearAll);
-    el('btn-hint').addEventListener('click', useHint);
-    el('btn-skip').addEventListener('click', skip);
-    el('btn-restart').addEventListener('click', () => window.location.reload());
-    el('btn-speak').addEventListener('click', speakSentence);
-    el('btn-word').addEventListener('click', () => speakWord(state.currentWord));
-    el('btn-thai').addEventListener('click', () => {
+    on(el('btn-check'), 'click', check);
+    on(el('btn-clear'), 'click', clearAll);
+    on(el('btn-hint'), 'click', useHint);
+    on(el('btn-skip'), 'click', skip);
+    on(el('btn-restart'), 'click', () => window.location.reload());
+    on(el('btn-speak'), 'click', speakSentence);
+    on(el('btn-word'), 'click', () => speakWord(state.currentWord));
+    on(el('btn-thai'), 'click', () => {
       const thai = state.currentRound?.thai;
       if (thai) speakThai(thai.word);
     });
-    el('btn-next').addEventListener('click', () => {
+    on(el('btn-next'), 'click', () => {
       if (state.mode === 'review') {
         state.mode = 'play';
         renderRound();
@@ -626,14 +643,27 @@ export function createSpellingGame({ activity }) {
         goToNext();
       }
     });
-    el('btn-back').addEventListener('click', enterReview);
-    el('btn-home').addEventListener('click', goHome);
-    document.addEventListener('keydown', onKeydown);
+    on(el('btn-back'), 'click', enterReview);
+    on(el('btn-home'), 'click', goHome);
+    on(document, 'keydown', onKeydown);
   }
 
-  return {
+  /** Tear this instance down: remove all its listeners and stop its audio. */
+  function deactivate() {
+    dead = true;
+    for (const off of unbindFns.splice(0)) off();
+    speech.stop();
+    if (activeGame === api) activeGame = null;
+  }
+
+  const api = {
     /** Start playing immediately (the start/level screen is owned by main.js). */
     start() {
+      if (dead) return;
+      // Only one game may be wired to the DOM at a time: the previous level's
+      // instance is deactivated first so its handlers/audio never overlap.
+      if (activeGame && activeGame !== api) activeGame.deactivate();
+      activeGame = api;
       el('activity-title').textContent = activity.title;
       el('activity-description').textContent = activity.description;
       el('footer-count').textContent = `${rounds.length} words · ${activity.template}`;
@@ -642,7 +672,10 @@ export function createSpellingGame({ activity }) {
       state.index = 0;
       renderRound();
     },
+    deactivate,
   };
+
+  return api;
 }
 
 // ---------- Confetti ----------
