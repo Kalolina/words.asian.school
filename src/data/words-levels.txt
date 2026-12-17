@@ -585,7 +585,7 @@
 6|pinecone|🌲|A scaly seed case of a pine tree
 6|raindrop|🌧️|A single drop of rain
 6|snowball|❄️|A ball made by squeezing snow together
-6|trombone|🎺|A brass instrument with a sliding part
+6|trombone|🎺|A brass instrument with a sliding part|/img/trombone.svg
 6|clarinet|🎵|A long black instrument with holes you blow into
 6|audience|👏|People who watch a show or listen to a performance
 6|princess|👸|The daughter of a king or queen

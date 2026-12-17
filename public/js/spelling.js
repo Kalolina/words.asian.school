@@ -3,6 +3,8 @@
  * Pure state helpers at the top, DOM rendering below.
  */
 
+import { renderWordVisual } from './word-visual.js?v=1';
+
 // ---------- Pure logic (unit-testable) ----------
 
 export function shuffle(list, rng = Math.random) {
@@ -243,7 +245,7 @@ export function createSpellingGame({ activity }) {
     state.currentRound = round;
     state.revealed = false;
 
-    el('word-emoji').textContent = round.emoji ?? '❓';
+    renderWordVisual(el('word-emoji'), round);
     el('word-solved').classList.add('hidden');
     el('word-thai').classList.add('hidden');
     el('btn-thai').classList.add('hidden');

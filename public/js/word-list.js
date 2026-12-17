@@ -2,6 +2,8 @@
 // Lists every word per level with its English definition and Thai
 // translation, plus listen buttons that reuse the server TTS proxy.
 
+import { renderWordVisual } from './word-visual.js';
+
 const DEFAULT_ACTIVITY_ID = '570b725764f241b1b24d56bbb1d3e9a9';
 const DEFAULT_VOICE = 'us-jenny-f';
 
@@ -151,7 +153,7 @@ function renderList() {
 
     const emoji = document.createElement('span');
     emoji.className = 'word-card-emoji';
-    emoji.textContent = w.emoji || '📘';
+    renderWordVisual(emoji, { ...w, emoji: w.emoji || '📘' });
 
     const word = document.createElement('h2');
     word.className = 'word-card-word';

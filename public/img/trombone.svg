@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" role="img" aria-label="Slide trombone">
+  <!-- slide: two parallel tubes joined by a U-bend (crook) on the left -->
+  <g fill="none" stroke="#e8a33d" stroke-width="9" stroke-linecap="round">
+    <path d="M28 42 H102"/>
+    <path d="M28 66 H102"/>
+    <path d="M28 42 A12 12 0 0 0 28 66"/>
+  </g>
+  <!-- slide brace -->
+  <line x1="66" y1="44" x2="66" y2="64" stroke="#c9881b" stroke-width="6" stroke-linecap="round"/>
+  <!-- neck curving up from the top tube into the bell section -->
+  <path d="M102 42 C 116 42 112 36 114 30" fill="none" stroke="#e8a33d" stroke-width="9" stroke-linecap="round"/>
+  <!-- bell flare -->
+  <path d="M108 36 L140 10 Q152 32 140 54 L108 38 Z" fill="#f4b942" stroke="#c9881b" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="141" cy="32" rx="7" ry="22" fill="#fde3a3" stroke="#c9881b" stroke-width="3"/>
+  <!-- mouthpiece at the neck joint -->
+  <path d="M96 26 h14 l-3 8 h-8 Z" fill="#c9881b"/>
+  <!-- highlight on slide tubes -->
+  <g fill="none" stroke="#f8d477" stroke-width="3" stroke-linecap="round">
+    <path d="M34 39.5 H96"/>
+    <path d="M34 63.5 H96"/>
+  </g>
+</svg>

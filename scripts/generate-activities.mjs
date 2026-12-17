@@ -1,8 +1,10 @@
 /**
  * Builds src/data/activities.json from src/data/words-levels.txt.
  *
- * Source line format:  level|word|emoji|hint
+ * Source line format:  level|word|emoji|hint[|image]
  *   - level: 1..6, where level N must contain words of exactly N+2 letters
+ *   - image: optional path (e.g. /img/foo.svg) for words whose emoji is a
+ *     poor match; the frontend renders the image instead of the emoji.
  *
  * Usage: node scripts/generate-activities.mjs
  */
@@ -35,11 +37,11 @@ const seen = new Map();
 
 lines.forEach((line, i) => {
   const parts = line.split('|');
-  if (parts.length !== 4) {
-    errors.push(`line ${i + 1}: expected 4 fields, got ${parts.length}`);
+  if (parts.length !== 4 && parts.length !== 5) {
+    errors.push(`line ${i + 1}: expected 4 or 5 fields, got ${parts.length}`);
     return;
   }
-  const [levelStr, word, emoji, hint] = parts.map((p) => p.trim());
+  const [levelStr, word, emoji, hint, image] = parts.map((p) => p.trim());
   const level = Number(levelStr);
   const at = `line ${i + 1} ("${word}")`;
 
@@ -68,7 +70,7 @@ lines.forEach((line, i) => {
     return;
   }
   seen.set(word, at);
-  byLevel.get(level).push({ word, emoji, hint, level });
+  byLevel.get(level).push({ word, emoji, hint, level, image: image || null });
 });
 
 const rounds = [1, 2, 3, 4, 5, 6].flatMap((l) =>
@@ -96,11 +98,15 @@ const activity = {
     'Spell the word - Drag or type the letters to their correct positions to spell the answer.',
   theme: 'classroom',
   roundsPerGame: 100,
-  rounds: rounds.map(({ word, emoji, hint }) => {
+  rounds: rounds.map(({ word, emoji, hint, image }) => {
     const thai = thaiMap[word];
-    if (!thai?.word || !thai?.desc) return { word, emoji, hint };
+    if (!thai?.word || !thai?.desc) {
+      return image ? { word, emoji, hint, image } : { word, emoji, hint };
+    }
     thaiCount += 1;
-    return { word, emoji, hint, thai: { word: thai.word, desc: thai.desc } };
+    const round = { word, emoji, hint, thai: { word: thai.word, desc: thai.desc } };
+    if (image) round.image = image;
+    return round;
   }),
 };
 

@@ -57,6 +57,7 @@ export function createApiRouter() {
       .map((r) => ({
         word: r.word,
         emoji: r.emoji ?? '',
+        image: r.image ?? null,
         hint: r.hint ?? '',
         thai: r.thai ?? null,
         level: Math.min(6, Math.max(1, r.word.length - 2)),

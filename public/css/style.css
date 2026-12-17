@@ -197,6 +197,7 @@ html, body {
   margin-bottom: 22px;
 }
 .word-emoji { font-size: clamp(3rem, 9vw, 5rem); line-height: 1.15; }
+.word-visual-img { height: 1.15em; width: auto; vertical-align: middle; }
 .word-solved {
   margin-top: 6px;
   font-size: clamp(1.4rem, 4vw, 2rem);
@@ -554,6 +555,7 @@ body.words-page {
 .word-card-emoji {
   font-size: 1.5rem;
 }
+.word-card-emoji .word-visual-img { height: 1.5em; width: auto; vertical-align: middle; }
 .word-card-word {
   font-size: 1.25rem;
   text-transform: lowercase;
