@@ -134,11 +134,14 @@ html, body {
   padding: 6px 4px 10px;
   font-weight: 700;
 }
-.home-btn {
+/* .btn.home-btn (not just .home-btn) so the solid backdrop also wins over
+   the dark-mode .btn/.btn-ghost translucent overrides further down. */
+.btn.home-btn {
   padding: 6px 12px;
   font-size: 1.15rem;
   line-height: 1;
   border-radius: 12px;
+  background: #494949;
 }
 .progress-label { font-size: 1rem; opacity: 0.95; }
 .score {
