@@ -498,3 +498,103 @@
 5|freeway|🛣️|A fast road for many cars
 5|gallery|🖼️|A place to see art
 5|cushion|🛋️|A soft pad you sit or lie on
+6|elephant|🐘|A huge gray animal with a long trunk
+6|birthday|🎂|The day you were born, with cake and candles
+6|sandwich|🥪|Food with fillings between two slices of bread
+6|computer|💻|A machine you use to work, play, and learn
+6|dinosaur|🦖|A giant animal that lived long, long ago
+6|umbrella|☔|You hold this over your head in the rain
+6|mountain|⛰️|A very tall hill of rock
+6|hospital|🏥|A place where doctors help sick people
+6|football|⚽|A game played with a round ball and a goal
+6|baseball|⚾|A game played with a bat, a ball, and gloves
+6|broccoli|🥦|A green vegetable that looks like a little tree
+6|lollipop|🍭|A hard candy on a stick that you lick
+6|lemonade|🍋|A cool sweet drink made from lemons
+6|smoothie|🥤|A thick drink made by blending fruit
+6|necklace|📿|Jewelry you wear around your neck
+6|backpack|🎒|A bag you carry on your back for school
+6|raincoat|🧥|A coat that keeps you dry in the rain
+6|children|👦|Young people; the plural of child
+6|building|🏢|A structure with walls and a roof, like a house or office
+6|bathroom|🚿|The room where you bathe and wash
+6|airplane|🛫|A large vehicle that flies in the sky
+6|sunshine|🌤️|Light and warmth from the sun
+6|snowfall|🌨️|When snow flakes fall from the sky
+6|midnight|🌙|Twelve o'clock at night
+6|starfish|⭐|A sea animal with five arms
+6|seashell|🐚|A hard shell found on the beach by the sea
+6|scissors|✂️|A tool with two blades for cutting paper
+6|notebook|📓|A book of blank pages for writing in
+6|textbook|📖|A book used for studying one subject
+6|homework|📝|School work you do at home
+6|question|❓|A sentence used to ask something
+6|alphabet|🔡|All the letters of a language in order
+6|sentence|✏️|A group of words that expresses a complete thought
+6|festival|🎉|A special day or time for celebration
+6|confetti|🎊|Small pieces of colored paper thrown at celebrations
+6|envelope|✉️|A paper cover that holds a letter
+6|painting|🎨|A picture you make with colors and a brush
+6|keyboard|🎹|Keys you press to type, or an instrument with black and white keys
+6|earphone|🎧|A small speaker you put in your ear to listen
+6|porridge|🥣|A soft warm food made by cooking grain in milk or water
+6|seatbelt|💺|A strap that keeps you safe in a car seat
+6|crossing|🚸|A marked place where people cross the road
+6|sidewalk|🚶|The path beside the road where people walk
+6|suitcase|🧳|A case you carry clothes in when traveling
+6|passport|🛂|An official book you show when traveling to other countries
+6|vacation|🏖️|Time away from school or work for fun or rest
+6|barbecue|🍖|Cooking food on a grill over fire
+6|lunchbox|🍱|A container that carries your lunch
+6|internet|🌐|A global network that connects computers
+6|password|🔑|A secret word used to unlock something
+6|wireless|📶|Technology that works without wires
+6|steering|🛞|Controlling which way a car or boat turns
+6|carousel|🎠|A ride with painted animals you sit on and go round and round
+6|joystick|🕹️|A lever you use to play video games
+6|champion|🏆|The winner of a competition
+6|swimming|🏊|Moving through water with your body
+6|exercise|🏋️|Activity that makes your body strong and healthy
+6|medicine|💊|Something you take when you are sick to feel better
+6|pharmacy|🏪|A shop that sells medicine
+6|mosquito|🦟|A tiny insect that bites and makes itchy bumps
+6|tortoise|🐢|A reptile with a shell that walks very slowly
+6|seahorse|🐠|A tiny fish shaped like a horse that lives in the sea
+6|flamingo|🦩|A pink bird that stands on one leg
+6|duckling|🦆|A baby duck
+6|reindeer|🦌|An animal that pulls Santa's sleigh
+6|squirrel|🐿️|A bushy-tailed animal that loves acorns
+6|hedgehog|🦔|A small animal covered in sharp spines
+6|kangaroo|🦘|An Australian animal that hops and carries babies in a pouch
+6|shopping|🛍️|Buying things from stores
+6|checkout|🛒|The place where you pay for things in a store
+6|colorful|🌈|Full of bright colors
+6|treasure|💰|A collection of gold, jewels, and other valuable things
+6|explorer|🧭|A person who travels to discover new places
+6|creative|✨|Having new and imaginative ideas
+6|kindness|💗|Being friendly, caring, and thoughtful to others
+6|together|🤝|With each other; in one group
+6|grateful|🙏|Feeling thankful
+6|thankful|😊|Pleased and glad; showing gratitude
+6|cucumber|🥒|A long green vegetable used in salads
+6|eggplant|🍆|A shiny purple vegetable
+6|mushroom|🍄|A soft umbrella-shaped thing that grows from the ground
+6|wardrobe|👗|A tall cabinet where you hang clothes
+6|mattress|🛏️|A thick pad you sleep on
+6|chestnut|🌰|A shiny brown nut that grows on a tree
+6|pinecone|🌲|A scaly seed case of a pine tree
+6|raindrop|🌧️|A single drop of rain
+6|snowball|❄️|A ball made by squeezing snow together
+6|trombone|🎺|A brass instrument with a sliding part
+6|clarinet|🎵|A long black instrument with holes you blow into
+6|audience|👏|People who watch a show or listen to a performance
+6|princess|👸|The daughter of a king or queen
+6|sailboat|⛵|A boat moved by the wind in its sails
+6|monument|🗽|A statue or building built to remember someone or something
+6|fountain|⛲|A structure where water shoots up into the air
+6|tricycle|🚲|A small vehicle with three wheels for a child to ride
+6|skeleton|💀|The frame of bones inside a body
+6|language|🗣️|A system of communication using spoken words
+6|cupboard|🗄️|A cabinet with shelves or doors where things are stored
+6|director|🎥|The person who guides a movie or play
+6|mealtime|🍽️|The time when you eat a meal

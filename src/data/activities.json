@@ -4506,6 +4506,906 @@
           "word": "อากาศ",
           "desc": "สภาพอากาศ เช่น แดด ฝน ลม และเมฆ"
         }
+      },
+      {
+        "word": "airplane",
+        "emoji": "🛫",
+        "hint": "A large vehicle that flies in the sky",
+        "thai": {
+          "word": "เครื่องบิน",
+          "desc": "พาหนะขนาดใหญ่ที่บินอยู่บนฟ้า"
+        }
+      },
+      {
+        "word": "alphabet",
+        "emoji": "🔡",
+        "hint": "All the letters of a language in order",
+        "thai": {
+          "word": "อักษร",
+          "desc": "ตัวอักษรทั้งหมดของภาษาเรียงตามลำดับ"
+        }
+      },
+      {
+        "word": "audience",
+        "emoji": "👏",
+        "hint": "People who watch a show or listen to a performance",
+        "thai": {
+          "word": "ผู้ชม",
+          "desc": "ผู้คนที่ดูการแสดงหรือฟังการนำเสนอ"
+        }
+      },
+      {
+        "word": "backpack",
+        "emoji": "🎒",
+        "hint": "A bag you carry on your back for school",
+        "thai": {
+          "word": "กระเป๋าเป้",
+          "desc": "กระเป๋าที่สะพายบนหลังไปโรงเรียน"
+        }
+      },
+      {
+        "word": "barbecue",
+        "emoji": "🍖",
+        "hint": "Cooking food on a grill over fire",
+        "thai": {
+          "word": "ปิ้งย่าง",
+          "desc": "การปรุงอาหารบนเตาไฟ"
+        }
+      },
+      {
+        "word": "baseball",
+        "emoji": "⚾",
+        "hint": "A game played with a bat, a ball, and gloves",
+        "thai": {
+          "word": "เบสบอล",
+          "desc": "กีฬาที่ใช้ไม้ตีลูกและถุงมือ"
+        }
+      },
+      {
+        "word": "bathroom",
+        "emoji": "🚿",
+        "hint": "The room where you bathe and wash",
+        "thai": {
+          "word": "ห้องน้ำ",
+          "desc": "ห้องสำหรับอาบน้ำและล้างตัว"
+        }
+      },
+      {
+        "word": "birthday",
+        "emoji": "🎂",
+        "hint": "The day you were born, with cake and candles",
+        "thai": {
+          "word": "วันเกิด",
+          "desc": "วันที่เราเกิด มีเค้กและเทียน"
+        }
+      },
+      {
+        "word": "broccoli",
+        "emoji": "🥦",
+        "hint": "A green vegetable that looks like a little tree",
+        "thai": {
+          "word": "บร็อกโคลี",
+          "desc": "ผักสีเขียวคล้ายต้นไม้เล็ก ๆ"
+        }
+      },
+      {
+        "word": "building",
+        "emoji": "🏢",
+        "hint": "A structure with walls and a roof, like a house or office",
+        "thai": {
+          "word": "อาคาร",
+          "desc": "สิ่งก่อสร้างที่มีผนังและหลังคา เช่น บ้านหรือสำนักงาน"
+        }
+      },
+      {
+        "word": "carousel",
+        "emoji": "🎠",
+        "hint": "A ride with painted animals you sit on and go round and round",
+        "thai": {
+          "word": "ม้าหมุน",
+          "desc": "เครื่องเล่นที่มีม้าสี ๆ ให้นั่งหมุนไปมา"
+        }
+      },
+      {
+        "word": "champion",
+        "emoji": "🏆",
+        "hint": "The winner of a competition",
+        "thai": {
+          "word": "แชมป์",
+          "desc": "ผู้ชนะของการแข่งขัน"
+        }
+      },
+      {
+        "word": "checkout",
+        "emoji": "🛒",
+        "hint": "The place where you pay for things in a store",
+        "thai": {
+          "word": "จุดจ่ายเงิน",
+          "desc": "ที่ที่เรายืนจ่ายของในร้าน"
+        }
+      },
+      {
+        "word": "chestnut",
+        "emoji": "🌰",
+        "hint": "A shiny brown nut that grows on a tree",
+        "thai": {
+          "word": "มะกะตา",
+          "desc": "ลูกไม้สีน้ำตาลมันวาวที่ขึ้นบนต้น"
+        }
+      },
+      {
+        "word": "children",
+        "emoji": "👦",
+        "hint": "Young people; the plural of child",
+        "thai": {
+          "word": "เด็ก ๆ",
+          "desc": "พวกเด็ก ๆ พหูพจน์ของคำว่า เด็ก"
+        }
+      },
+      {
+        "word": "clarinet",
+        "emoji": "🎵",
+        "hint": "A long black instrument with holes you blow into",
+        "thai": {
+          "word": "คลาริเน็ต",
+          "desc": "เครื่องดนตรีดำยาวที่มีรูสำหรับเป่า"
+        }
+      },
+      {
+        "word": "colorful",
+        "emoji": "🌈",
+        "hint": "Full of bright colors",
+        "thai": {
+          "word": "มีสีสัน",
+          "desc": "มีสีสวย ๆ หลายสี"
+        }
+      },
+      {
+        "word": "computer",
+        "emoji": "💻",
+        "hint": "A machine you use to work, play, and learn",
+        "thai": {
+          "word": "คอมพิวเตอร์",
+          "desc": "เครื่องใช้สำหรับทำงาน เล่นเกม และเรียนรู้"
+        }
+      },
+      {
+        "word": "confetti",
+        "emoji": "🎊",
+        "hint": "Small pieces of colored paper thrown at celebrations",
+        "thai": {
+          "word": "กระดาษโปรย",
+          "desc": "เศษกระดาษสี ๆ ที่โปรยในงานเฉลิมฉลอง"
+        }
+      },
+      {
+        "word": "creative",
+        "emoji": "✨",
+        "hint": "Having new and imaginative ideas",
+        "thai": {
+          "word": "คิดสร้างสรรค์",
+          "desc": "มีไอเดียใหม่ ๆ ที่แปลกและน่าสนใจ"
+        }
+      },
+      {
+        "word": "crossing",
+        "emoji": "🚸",
+        "hint": "A marked place where people cross the road",
+        "thai": {
+          "word": "ทางข้าม",
+          "desc": "จุดขีดเส้นสำหรับให้คนข้ามถนน"
+        }
+      },
+      {
+        "word": "cucumber",
+        "emoji": "🥒",
+        "hint": "A long green vegetable used in salads",
+        "thai": {
+          "word": "แตงกวา",
+          "desc": "ผักยาวสีเขียว นิยมนำมาทำสลัด"
+        }
+      },
+      {
+        "word": "cupboard",
+        "emoji": "🗄️",
+        "hint": "A cabinet with shelves or doors where things are stored",
+        "thai": {
+          "word": "ตู้เก็บของ",
+          "desc": "ตู้ที่มีชั้นหรือประตูสำหรับเก็บของ"
+        }
+      },
+      {
+        "word": "dinosaur",
+        "emoji": "🦖",
+        "hint": "A giant animal that lived long, long ago",
+        "thai": {
+          "word": "ไดโนเสาร์",
+          "desc": "สัตว์ขนาดยักษ์ที่อาศัยอยู่บนโลกเมื่อหลายล้านปีมาแล้ว"
+        }
+      },
+      {
+        "word": "director",
+        "emoji": "🎥",
+        "hint": "The person who guides a movie or play",
+        "thai": {
+          "word": "ผู้กำกับ",
+          "desc": "คนที่ดูแลภาพยนต์หรือละคร"
+        }
+      },
+      {
+        "word": "duckling",
+        "emoji": "🦆",
+        "hint": "A baby duck",
+        "thai": {
+          "word": "ลูกเป็ด",
+          "desc": "เป็ดที่ยังเล็ก"
+        }
+      },
+      {
+        "word": "earphone",
+        "emoji": "🎧",
+        "hint": "A small speaker you put in your ear to listen",
+        "thai": {
+          "word": "หูฟัง",
+          "desc": "ลำโพงเล็ก ๆ ที่ใส่ในหูเพื่อฟังเสียง"
+        }
+      },
+      {
+        "word": "eggplant",
+        "emoji": "🍆",
+        "hint": "A shiny purple vegetable",
+        "thai": {
+          "word": "มะเขือ",
+          "desc": "ผักสีม่วงมันวาว"
+        }
+      },
+      {
+        "word": "elephant",
+        "emoji": "🐘",
+        "hint": "A huge gray animal with a long trunk",
+        "thai": {
+          "word": "ช้าง",
+          "desc": "สัตว์ตัวใหญ่ที่มีงวงยาว"
+        }
+      },
+      {
+        "word": "envelope",
+        "emoji": "✉️",
+        "hint": "A paper cover that holds a letter",
+        "thai": {
+          "word": "ซองจดหมาย",
+          "desc": "กระดาษที่ห่อไว้สำหรับส่งจดหมาย"
+        }
+      },
+      {
+        "word": "exercise",
+        "emoji": "🏋️",
+        "hint": "Activity that makes your body strong and healthy",
+        "thai": {
+          "word": "การออกกำลังกาย",
+          "desc": "กิจกรรมที่ทำให้ร่างกายแข็งแรง"
+        }
+      },
+      {
+        "word": "explorer",
+        "emoji": "🧭",
+        "hint": "A person who travels to discover new places",
+        "thai": {
+          "word": "นักสำรวจ",
+          "desc": "คนที่เดินทางเพื่อค้นพบสถานที่ใหม่ ๆ"
+        }
+      },
+      {
+        "word": "festival",
+        "emoji": "🎉",
+        "hint": "A special day or time for celebration",
+        "thai": {
+          "word": "งานเทศกาล",
+          "desc": "วันพิเศษสำหรับการเฉลิมฉลอง"
+        }
+      },
+      {
+        "word": "flamingo",
+        "emoji": "🦩",
+        "hint": "A pink bird that stands on one leg",
+        "thai": {
+          "word": "นกฟลา밍โก",
+          "desc": "นกสีชมพูที่มักยืนขาข้างเดียว"
+        }
+      },
+      {
+        "word": "football",
+        "emoji": "⚽",
+        "hint": "A game played with a round ball and a goal",
+        "thai": {
+          "word": "ฟุตบอล",
+          "desc": "กีฬาที่เล่นด้วยลูกกลมและทำประตู"
+        }
+      },
+      {
+        "word": "fountain",
+        "emoji": "⛲",
+        "hint": "A structure where water shoots up into the air",
+        "thai": {
+          "word": "น้ำพุ",
+          "desc": "สิ่งก่อสร้างที่พ่นน้ำขึ้นสู่ท้องฟ้า"
+        }
+      },
+      {
+        "word": "grateful",
+        "emoji": "🙏",
+        "hint": "Feeling thankful",
+        "thai": {
+          "word": "ซาบซึ้ง",
+          "desc": "รู้สึกขอบคุณจากใจ"
+        }
+      },
+      {
+        "word": "hedgehog",
+        "emoji": "🦔",
+        "hint": "A small animal covered in sharp spines",
+        "thai": {
+          "word": "เม่น",
+          "desc": "สัตว์เล็กที่ตัวมีหนามแหลม ๆ"
+        }
+      },
+      {
+        "word": "homework",
+        "emoji": "📝",
+        "hint": "School work you do at home",
+        "thai": {
+          "word": "การบ้าน",
+          "desc": "งานโรงเรียนที่ต้องทำที่บ้าน"
+        }
+      },
+      {
+        "word": "hospital",
+        "emoji": "🏥",
+        "hint": "A place where doctors help sick people",
+        "thai": {
+          "word": "โรงพยาบาล",
+          "desc": "สถานที่ที่แพทย์รักษาคนป่วย"
+        }
+      },
+      {
+        "word": "internet",
+        "emoji": "🌐",
+        "hint": "A global network that connects computers",
+        "thai": {
+          "word": "อินเทอร์เน็ต",
+          "desc": "เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก"
+        }
+      },
+      {
+        "word": "joystick",
+        "emoji": "🕹️",
+        "hint": "A lever you use to play video games",
+        "thai": {
+          "word": "ก้านบังคับ",
+          "desc": "ก้านที่กดและหมุนเพื่อเล่นเกม"
+        }
+      },
+      {
+        "word": "kangaroo",
+        "emoji": "🦘",
+        "hint": "An Australian animal that hops and carries babies in a pouch",
+        "thai": {
+          "word": "จิงโจ้",
+          "desc": "สัตว์ของออสเตรเลียที่กระโดดมีถุงไว้ลูก"
+        }
+      },
+      {
+        "word": "keyboard",
+        "emoji": "🎹",
+        "hint": "Keys you press to type, or an instrument with black and white keys",
+        "thai": {
+          "word": "แป้นพิมพ์",
+          "desc": "ปุ่มที่กดเพื่อพิมพ์ ตัวอักษร หรือคีย์ของดนตรี"
+        }
+      },
+      {
+        "word": "kindness",
+        "emoji": "💗",
+        "hint": "Being friendly, caring, and thoughtful to others",
+        "thai": {
+          "word": "ความเมตตา",
+          "desc": "การปฏิบัติต่อผู้อื่นด้วยมิตรภาพและความเอื้อเฟื้อ"
+        }
+      },
+      {
+        "word": "language",
+        "emoji": "🗣️",
+        "hint": "A system of communication using spoken words",
+        "thai": {
+          "word": "ภาษา",
+          "desc": "ระบบการสื่อสารด้วยคำพูด"
+        }
+      },
+      {
+        "word": "lemonade",
+        "emoji": "🍋",
+        "hint": "A cool sweet drink made from lemons",
+        "thai": {
+          "word": "น้ำมะนาว",
+          "desc": "เครื่องดื่มรสเปรี้ยวหวานจากมะนาว"
+        }
+      },
+      {
+        "word": "lollipop",
+        "emoji": "🍭",
+        "hint": "A hard candy on a stick that you lick",
+        "thai": {
+          "word": "ลูกอมไม้",
+          "desc": "ลูกอมแข็งที่ติดกับไม้ que"
+        }
+      },
+      {
+        "word": "lunchbox",
+        "emoji": "🍱",
+        "hint": "A container that carries your lunch",
+        "thai": {
+          "word": "กล่องข้าว",
+          "desc": "กล่องใส่ข้าวกลางวัน"
+        }
+      },
+      {
+        "word": "mattress",
+        "emoji": "🛏️",
+        "hint": "A thick pad you sleep on",
+        "thai": {
+          "word": "ที่นอน",
+          "desc": "ที่หนานุ่มสำหรับนอน"
+        }
+      },
+      {
+        "word": "mealtime",
+        "emoji": "🍽️",
+        "hint": "The time when you eat a meal",
+        "thai": {
+          "word": "มื้ออาหาร",
+          "desc": "เวลาที่เราทานอาหาร"
+        }
+      },
+      {
+        "word": "medicine",
+        "emoji": "💊",
+        "hint": "Something you take when you are sick to feel better",
+        "thai": {
+          "word": "ยา",
+          "desc": "สิ่งที่กินเมื่อป่วยให้หายดีขึ้น"
+        }
+      },
+      {
+        "word": "midnight",
+        "emoji": "🌙",
+        "hint": "Twelve o'clock at night",
+        "thai": {
+          "word": "เที่ยงคืน",
+          "desc": "เวลา 12.00 น. ของกลางคืน"
+        }
+      },
+      {
+        "word": "monument",
+        "emoji": "🗽",
+        "hint": "A statue or building built to remember someone or something",
+        "thai": {
+          "word": "อนุสาวรีย์",
+          "desc": "รูปปั้นหรืออาคารที่สร้างไว้เพื่อรำลึกถึง"
+        }
+      },
+      {
+        "word": "mosquito",
+        "emoji": "🦟",
+        "hint": "A tiny insect that bites and makes itchy bumps",
+        "thai": {
+          "word": "ยุง",
+          "desc": "แมลงเล็ก ๆ ที่กัดจนคัน"
+        }
+      },
+      {
+        "word": "mountain",
+        "emoji": "⛰️",
+        "hint": "A very tall hill of rock",
+        "thai": {
+          "word": "ภูเขา",
+          "desc": "เนินหินสูงมาก"
+        }
+      },
+      {
+        "word": "mushroom",
+        "emoji": "🍄",
+        "hint": "A soft umbrella-shaped thing that grows from the ground",
+        "thai": {
+          "word": "เห็ด",
+          "desc": "สิ่งที่ขึ้นจากพื้นดิน รูปทรงเหมือนร่ม"
+        }
+      },
+      {
+        "word": "necklace",
+        "emoji": "📿",
+        "hint": "Jewelry you wear around your neck",
+        "thai": {
+          "word": "สร้อยคอ",
+          "desc": "เครื่องประดับที่สวมรอบคอ"
+        }
+      },
+      {
+        "word": "notebook",
+        "emoji": "📓",
+        "hint": "A book of blank pages for writing in",
+        "thai": {
+          "word": "สมุด",
+          "desc": "หนังสือหน้าขาวสำหรับเขียน"
+        }
+      },
+      {
+        "word": "painting",
+        "emoji": "🎨",
+        "hint": "A picture you make with colors and a brush",
+        "thai": {
+          "word": "ภาพวาด",
+          "desc": "ภาพที่คุณสร้างด้วยสีและพู่กัน"
+        }
+      },
+      {
+        "word": "passport",
+        "emoji": "🛂",
+        "hint": "An official book you show when traveling to other countries",
+        "thai": {
+          "word": "พาสปอร์ต",
+          "desc": "หนังสือเล่มสำคัญที่ใช้เวลาเดินทางต่างประเทศ"
+        }
+      },
+      {
+        "word": "password",
+        "emoji": "🔑",
+        "hint": "A secret word used to unlock something",
+        "thai": {
+          "word": "รหัสผ่าน",
+          "desc": "คำลับที่ใช้เพื่อปลดล็อกสิ่งต่าง ๆ"
+        }
+      },
+      {
+        "word": "pharmacy",
+        "emoji": "🏪",
+        "hint": "A shop that sells medicine",
+        "thai": {
+          "word": "ร้านขายยา",
+          "desc": "ร้านที่ขายยา"
+        }
+      },
+      {
+        "word": "pinecone",
+        "emoji": "🌲",
+        "hint": "A scaly seed case of a pine tree",
+        "thai": {
+          "word": "ลูกสน",
+          "desc": "ผลของต้นสน ที่มีเกล็ด ๆ ซ้อนกัน"
+        }
+      },
+      {
+        "word": "porridge",
+        "emoji": "🥣",
+        "hint": "A soft warm food made by cooking grain in milk or water",
+        "thai": {
+          "word": "โจ๊ก",
+          "desc": "อาหารนุ่ม ๆ ปรุงจากข้าวในน้ำหรือ นม"
+        }
+      },
+      {
+        "word": "princess",
+        "emoji": "👸",
+        "hint": "The daughter of a king or queen",
+        "thai": {
+          "word": "เจ้าหญิง",
+          "desc": "ลูกสาวของพระราชาหรือพระนาง"
+        }
+      },
+      {
+        "word": "question",
+        "emoji": "❓",
+        "hint": "A sentence used to ask something",
+        "thai": {
+          "word": "คำถาม",
+          "desc": "ประโยคที่ใช้ถามสิ่งต่าง ๆ"
+        }
+      },
+      {
+        "word": "raincoat",
+        "emoji": "🧥",
+        "hint": "A coat that keeps you dry in the rain",
+        "thai": {
+          "word": "เสื้อกันฝน",
+          "desc": "เสื้อที่ช่วยไม่ให้เปียกฝน"
+        }
+      },
+      {
+        "word": "raindrop",
+        "emoji": "🌧️",
+        "hint": "A single drop of rain",
+        "thai": {
+          "word": "หยดฝน",
+          "desc": "หยดน้ำของฝนที่ตกลงมาจากฟ้า"
+        }
+      },
+      {
+        "word": "reindeer",
+        "emoji": "🦌",
+        "hint": "An animal that pulls Santa's sleigh",
+        "thai": {
+          "word": "กวางเรนเดียร์",
+          "desc": "สัตว์ที่ลากเลื่อนของซานตาคลอส"
+        }
+      },
+      {
+        "word": "sailboat",
+        "emoji": "⛵",
+        "hint": "A boat moved by the wind in its sails",
+        "thai": {
+          "word": "เรือใบ",
+          "desc": "เรือที่เดินเรือด้วยลมในใบเรือ"
+        }
+      },
+      {
+        "word": "sandwich",
+        "emoji": "🥪",
+        "hint": "Food with fillings between two slices of bread",
+        "thai": {
+          "word": "แซนด์วิช",
+          "desc": "อาหารมีไส้ระหว่างขนมปังสองแผ่น"
+        }
+      },
+      {
+        "word": "scissors",
+        "emoji": "✂️",
+        "hint": "A tool with two blades for cutting paper",
+        "thai": {
+          "word": "กรรไกร",
+          "desc": "เครื่องมือมีสองใบมีดสำหรับตัดกระดาษ"
+        }
+      },
+      {
+        "word": "seahorse",
+        "emoji": "🐠",
+        "hint": "A tiny fish shaped like a horse that lives in the sea",
+        "thai": {
+          "word": "ม้าทะเล",
+          "desc": "ปลาเล็ก ๆ รูปทรงเหมือนม้าอาศัยอยู่ในทะเล"
+        }
+      },
+      {
+        "word": "seashell",
+        "emoji": "🐚",
+        "hint": "A hard shell found on the beach by the sea",
+        "thai": {
+          "word": "เปลือกหอย",
+          "desc": "เปลือกหอยที่พบตามชายหาดริมทะเล"
+        }
+      },
+      {
+        "word": "seatbelt",
+        "emoji": "💺",
+        "hint": "A strap that keeps you safe in a car seat",
+        "thai": {
+          "word": "สายรัดความปลอดภัย",
+          "desc": "สายรัดที่ช่วยความปลอดภัยเมื่อนั่งในรถ"
+        }
+      },
+      {
+        "word": "sentence",
+        "emoji": "✏️",
+        "hint": "A group of words that expresses a complete thought",
+        "thai": {
+          "word": "ประโยค",
+          "desc": "กลุ่มคำที่สื่อความหมายครบถ้วน"
+        }
+      },
+      {
+        "word": "shopping",
+        "emoji": "🛍️",
+        "hint": "Buying things from stores",
+        "thai": {
+          "word": "การช้อปปิ้ง",
+          "desc": "การไปซื้อของตามร้าน ๆ"
+        }
+      },
+      {
+        "word": "sidewalk",
+        "emoji": "🚶",
+        "hint": "The path beside the road where people walk",
+        "thai": {
+          "word": "ทางเดิน",
+          "desc": "ทางเดินริมถนนสำหรับให้ผู้คนเดิน"
+        }
+      },
+      {
+        "word": "skeleton",
+        "emoji": "💀",
+        "hint": "The frame of bones inside a body",
+        "thai": {
+          "word": "โครงกระดูก",
+          "desc": "โครงกระดูกที่อยู่ภายในร่างกาย"
+        }
+      },
+      {
+        "word": "smoothie",
+        "emoji": "🥤",
+        "hint": "A thick drink made by blending fruit",
+        "thai": {
+          "word": "สมูทตี้",
+          "desc": "เครื่องดื่มข้นปั่นจากผลไม้"
+        }
+      },
+      {
+        "word": "snowball",
+        "emoji": "❄️",
+        "hint": "A ball made by squeezing snow together",
+        "thai": {
+          "word": "ลูกบอลหิมะ",
+          "desc": "ลูกบอลที่ปั้นจากหิมะ"
+        }
+      },
+      {
+        "word": "snowfall",
+        "emoji": "🌨️",
+        "hint": "When snow flakes fall from the sky",
+        "thai": {
+          "word": "หิมะโปรย",
+          "desc": "ตอนที่เม็ดหิมะโปรยปรายลงมาจากฟ้า"
+        }
+      },
+      {
+        "word": "squirrel",
+        "emoji": "🐿️",
+        "hint": "A bushy-tailed animal that loves acorns",
+        "thai": {
+          "word": "กระรอก",
+          "desc": "สัตว์ที่มีหางพวง ชอบกินเมล็ดโอ๊ก"
+        }
+      },
+      {
+        "word": "starfish",
+        "emoji": "⭐",
+        "hint": "A sea animal with five arms",
+        "thai": {
+          "word": "ดาวทะเล",
+          "desc": "สัตว์ทะเลที่มีแขนห้าแฉก"
+        }
+      },
+      {
+        "word": "steering",
+        "emoji": "🛞",
+        "hint": "Controlling which way a car or boat turns",
+        "thai": {
+          "word": "การบังคับทิศทาง",
+          "desc": "การควบคุมว่ารถหรือเรือจะหันไปทางใด"
+        }
+      },
+      {
+        "word": "suitcase",
+        "emoji": "🧳",
+        "hint": "A case you carry clothes in when traveling",
+        "thai": {
+          "word": "กระเป๋าเดินทาง",
+          "desc": "กระเป๋าสำหรับใส่เสื้อผ้าเวลาไปเที่ยว"
+        }
+      },
+      {
+        "word": "sunshine",
+        "emoji": "🌤️",
+        "hint": "Light and warmth from the sun",
+        "thai": {
+          "word": "แสงแดด",
+          "desc": "แสงและความอบอุ่นจากดวงอาทิตย์"
+        }
+      },
+      {
+        "word": "swimming",
+        "emoji": "🏊",
+        "hint": "Moving through water with your body",
+        "thai": {
+          "word": "การว่ายน้ำ",
+          "desc": "การเคลื่อนไหวอยู่ในน้ำด้วยร่างกาย"
+        }
+      },
+      {
+        "word": "textbook",
+        "emoji": "📖",
+        "hint": "A book used for studying one subject",
+        "thai": {
+          "word": "หนังสือเรียน",
+          "desc": "หนังสือที่ใช้เรียนวิชาใดวิชาหนึ่ง"
+        }
+      },
+      {
+        "word": "thankful",
+        "emoji": "😊",
+        "hint": "Pleased and glad; showing gratitude",
+        "thai": {
+          "word": "ขอบคุณ",
+          "desc": "รู้สึกยินดีและขอบคุณ"
+        }
+      },
+      {
+        "word": "together",
+        "emoji": "🤝",
+        "hint": "With each other; in one group",
+        "thai": {
+          "word": "ด้วยกัน",
+          "desc": "อยู่รวมกันเป็นกลุ่มเดียว"
+        }
+      },
+      {
+        "word": "tortoise",
+        "emoji": "🐢",
+        "hint": "A reptile with a shell that walks very slowly",
+        "thai": {
+          "word": "เต่าดิน",
+          "desc": "สัตว์มีกระดองที่เดินช้ามาก"
+        }
+      },
+      {
+        "word": "treasure",
+        "emoji": "💰",
+        "hint": "A collection of gold, jewels, and other valuable things",
+        "thai": {
+          "word": "สมบัติ",
+          "desc": "ทองคำ อัญมณี และสิ่งมีค่าต่าง ๆ"
+        }
+      },
+      {
+        "word": "tricycle",
+        "emoji": "🚲",
+        "hint": "A small vehicle with three wheels for a child to ride",
+        "thai": {
+          "word": "รถสามล้อ",
+          "desc": "รถสามล้อที่เด็ก ๆ ขี่"
+        }
+      },
+      {
+        "word": "trombone",
+        "emoji": "🎺",
+        "hint": "A brass instrument with a sliding part",
+        "thai": {
+          "word": "ตรอมโบน",
+          "desc": "เครื่องดนตรีทองเหลืองที่มีท่อยื่นเข้า-ออก"
+        }
+      },
+      {
+        "word": "umbrella",
+        "emoji": "☔",
+        "hint": "You hold this over your head in the rain",
+        "thai": {
+          "word": "ร่ม",
+          "desc": "ใช้กันฝนเวลาออกนอกบ้าน"
+        }
+      },
+      {
+        "word": "vacation",
+        "emoji": "🏖️",
+        "hint": "Time away from school or work for fun or rest",
+        "thai": {
+          "word": "วันหยุดยาว",
+          "desc": "เวลาที่ได้พักจากโรงเรียนหรืองาน"
+        }
+      },
+      {
+        "word": "wardrobe",
+        "emoji": "👗",
+        "hint": "A tall cabinet where you hang clothes",
+        "thai": {
+          "word": "ตู้เสื้อผ้า",
+          "desc": "ตู้สูงสำหรับแขวนเสื้อผ้า"
+        }
+      },
+      {
+        "word": "wireless",
+        "emoji": "📶",
+        "hint": "Technology that works without wires",
+        "thai": {
+          "word": "ไร้สาย",
+          "desc": "เทคโนโลยีที่ทำงานได้โดยไม่ต้องใช้สาย"
+        }
       }
     ]
   }

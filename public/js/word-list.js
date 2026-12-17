@@ -11,6 +11,7 @@ const LEVEL_LABELS = {
   3: '5 letters',
   4: '6 letters',
   5: '7 letters',
+  6: '8 letters',
 };
 
 const el = (id) => document.getElementById(id);
@@ -88,7 +89,7 @@ function wordsForLevel(level) {
 function renderTabs() {
   const tabs = el('level-tabs');
   tabs.innerHTML = '';
-  for (let level = 1; level <= 5; level++) {
+  for (let level = 1; level <= 6; level++) {
     const count = allWords.filter((w) => w.level === level).length;
     const btn = document.createElement('button');
     btn.type = 'button';

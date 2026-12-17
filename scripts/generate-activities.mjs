@@ -2,7 +2,7 @@
  * Builds src/data/activities.json from src/data/words-levels.txt.
  *
  * Source line format:  level|word|emoji|hint
- *   - level: 1..5, where level N must contain words of exactly N+2 letters
+ *   - level: 1..6, where level N must contain words of exactly N+2 letters
  *
  * Usage: node scripts/generate-activities.mjs
  */
@@ -29,7 +29,7 @@ const lines = readFileSync(SOURCE, 'utf8')
   .map((l) => l.trim())
   .filter(Boolean);
 
-const byLevel = new Map([[1, []], [2, []], [3, []], [4, []], [5, []]]);
+const byLevel = new Map([[1, []], [2, []], [3, []], [4, []], [5, []], [6, []]]);
 const errors = [];
 const seen = new Map();
 
@@ -43,8 +43,8 @@ lines.forEach((line, i) => {
   const level = Number(levelStr);
   const at = `line ${i + 1} ("${word}")`;
 
-  if (!Number.isInteger(level) || level < 1 || level > 5) {
-    errors.push(`${at}: level must be 1-5`);
+  if (!Number.isInteger(level) || level < 1 || level > 6) {
+    errors.push(`${at}: level must be 1-6`);
     return;
   }
   if (!/^[a-z]+$/.test(word)) {
@@ -71,13 +71,13 @@ lines.forEach((line, i) => {
   byLevel.get(level).push({ word, emoji, hint, level });
 });
 
-const rounds = [1, 2, 3, 4, 5].flatMap((l) =>
+const rounds = [1, 2, 3, 4, 5, 6].flatMap((l) =>
   byLevel.get(l).sort((a, b) => a.word.localeCompare(b.word))
 );
 
-const counts = [1, 2, 3, 4, 5].map((l) => `L${l}:${byLevel.get(l).length}`).join(' ');
+const counts = [1, 2, 3, 4, 5, 6].map((l) => `L${l}:${byLevel.get(l).length}`).join(' ');
 
-for (const level of [1, 2, 3, 4, 5]) {
+for (const level of [1, 2, 3, 4, 5, 6]) {
   if (byLevel.get(level).length !== 100) {
     errors.push(`level ${level} must have exactly 100 words, has ${byLevel.get(level).length}`);
   }

@@ -126,6 +126,23 @@ html, body {
 .btn-large { font-size: 1.3rem; padding: 14px 44px; border-radius: 14px; }
 .btn-ghost { background: rgba(255, 255, 255, 0.18); }
 
+/* Smaller secondary CTA under Play: solid brand yellow with dark text
+   (black on yellow keeps ~12:1 contrast in both color schemes). The
+   .btn.btn-practice prefix wins over the dark-mode .btn overrides below.
+   It is an <a>, so reset link decoration and keep it inline-block. */
+.btn.btn-practice {
+  display: block;
+  width: fit-content;
+  margin: 12px auto 0;
+  padding: 8px 26px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  background: var(--brand-yellow);
+  color: #111;
+  box-shadow: 0 3px 0 #c79417;
+}
+.btn.btn-practice:hover { background: #ffd25e; }
+
 /* ---------- Game header ---------- */
 .game-header {
   display: flex;

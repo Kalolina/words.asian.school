@@ -14,6 +14,8 @@ import { readFileSync, writeFileSync, copyFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const LLM_URL = process.env.LLM_URL || 'http://127.0.0.1:8787/v1/chat/completions';
+// LM Studio llama-server backends require a bearer key; plain servers don't.
+const LLM_API_KEY = process.env.LLM_API_KEY || '';
 const CONCURRENCY = Number(process.env.CONCURRENCY) || 6;
 
 const WORDS = new URL('../src/data/words-levels.txt', import.meta.url);
@@ -37,7 +39,10 @@ try {
 async function chat(prompt, { maxTokens = 100 } = {}) {
   const res = await fetch(LLM_URL, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      ...(LLM_API_KEY ? { Authorization: `Bearer ${LLM_API_KEY}` } : {}),
+    },
     body: JSON.stringify({
       messages: [{ role: 'user', content: prompt }],
       temperature: 0.1,

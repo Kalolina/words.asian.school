@@ -16,18 +16,19 @@ const LEVEL_LABELS = {
   3: '5 letters',
   4: '6 letters',
   5: '7 letters',
+  6: '8 letters',
 };
 
 const el = (id) => document.getElementById(id);
 const savedLevel = Number(window.localStorage?.getItem('ww.level'));
-let selectedLevel = savedLevel >= 1 && savedLevel <= 5 ? savedLevel : 1;
+let selectedLevel = savedLevel >= 1 && savedLevel <= 6 ? savedLevel : 1;
 
 function setupStartScreen(activity) {
   el('activity-title').textContent = activity.title;
   el('activity-description').textContent = activity.description;
 
   const picker = el('level-picker');
-  for (let level = 1; level <= 5; level++) {
+  for (let level = 1; level <= 6; level++) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'level-btn' + (level === selectedLevel ? ' selected' : '');
@@ -55,7 +56,7 @@ async function boot() {
     const activity = await fetchActivity(activityId);
     document.title = activity.title;
     setupStartScreen(activity);
-    el('footer-count').textContent = `${activity.rounds.length} words · 5 levels`;
+    el('footer-count').textContent = `${activity.rounds.length} words · 6 levels`;
     el('screen-loading').classList.add('hidden');
     el('screen-start').classList.remove('hidden');
   } catch (err) {
