@@ -160,6 +160,9 @@ html, body {
   border-radius: 12px;
   background: #494949;
 }
+/* On the words page the home button shares the level-tabs flex row; keep
+   it vertically centered instead of stretching to the tabs' full height. */
+.level-tabs .home-btn { align-self: center; }
 .progress-label { font-size: 1rem; opacity: 0.95; }
 .score {
   background: rgba(0, 0, 0, 0.22);

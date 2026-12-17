@@ -89,6 +89,15 @@ function wordsForLevel(level) {
 function renderTabs() {
   const tabs = el('level-tabs');
   tabs.innerHTML = '';
+  // Home button first, so it sits to the left of the Level 1 tab.
+  // renderTabs() clears the nav, so it is (re)created here each render.
+  const home = document.createElement('a');
+  home.className = 'btn btn-ghost home-btn words-home-btn';
+  home.href = '/';
+  home.title = 'Back to the game';
+  home.setAttribute('aria-label', 'Home');
+  home.textContent = '🏠';
+  tabs.appendChild(home);
   for (let level = 1; level <= 6; level++) {
     const count = allWords.filter((w) => w.level === level).length;
     const btn = document.createElement('button');
