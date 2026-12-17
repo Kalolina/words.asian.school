@@ -592,7 +592,7 @@
 6|sailboat|⛵|A boat moved by the wind in its sails
 6|monument|🗽|A statue or building built to remember someone or something
 6|fountain|⛲|A structure where water shoots up into the air
-6|tricycle|🚲|A small vehicle with three wheels for a child to ride
+6|tricycle|🛺|A small vehicle with three wheels for a child to ride
 6|skeleton|💀|The frame of bones inside a body
 6|language|🗣️|A system of communication using spoken words
 6|cupboard|🗄️|A cabinet with shelves or doors where things are stored
