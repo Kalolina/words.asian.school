@@ -6,8 +6,8 @@
   --brand-green-dark: #47953a;
   --brand-yellow: #ffc42e;
   --brand-red: #e8503a;
-  /* Grey-to-black page backdrop. */
-  --bg: linear-gradient(160deg, #a9a9a9 0%, #000000 100%);
+  /* Solid sky-blue page backdrop. */
+  --bg: #27a4ff;
   --tile: #ffffff;
   --tile-shadow: rgba(0, 0, 0, 0.25);
   /* Declare dual-scheme support so mobile browsers don't force-darken
@@ -624,7 +624,10 @@ body.words-page {
    interactive control gets an explicit, high-contrast treatment here. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: linear-gradient(160deg, #a9a9a9 0%, #000000 100%);
+    /* Darker sibling of the light-mode #27a4ff: keeps the page solid and
+       on-brand while white body text stays ~10:1 (AAA) instead of the
+       ~2.7:1 it would have on the bright blue. */
+    --bg: #0f4266;
     --tile-shadow: rgba(0, 0, 0, 0.5);
   }
 
