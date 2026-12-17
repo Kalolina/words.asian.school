@@ -215,7 +215,12 @@ async function initVoiceSelect() {
   select.value = [...select.options].some((o) => o.value === saved)
     ? saved
     : DEFAULT_VOICE;
-  select.addEventListener('change', () => storage.set('ww.voice', select.value));
+  select.addEventListener('change', () => {
+    storage.set('ww.voice', select.value);
+    // Reload so every listen button re-renders with the newly selected
+    // voice (buttons capture the voice at render time).
+    window.location.reload();
+  });
 }
 
 async function init() {
