@@ -134,6 +134,12 @@ html, body {
   padding: 6px 4px 10px;
   font-weight: 700;
 }
+.home-btn {
+  padding: 6px 12px;
+  font-size: 1.15rem;
+  line-height: 1;
+  border-radius: 12px;
+}
 .progress-label { font-size: 1rem; opacity: 0.95; }
 .score {
   background: rgba(0, 0, 0, 0.22);

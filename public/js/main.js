@@ -1,5 +1,5 @@
 import { fetchActivity } from './api.js?v=11';
-import { createSpellingGame } from './spelling.js?v=11';
+import { createSpellingGame } from './spelling.js?v=12';
 
 const DEFAULT_ACTIVITY_ID = '570b725764f241b1b24d56bbb1d3e9a9';
 

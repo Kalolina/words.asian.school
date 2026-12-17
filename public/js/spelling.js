@@ -425,6 +425,13 @@ export function createSpellingGame({ activity }) {
     }
   }
 
+  /** Leave the game and return to the start screen (level picker). */
+  function goHome() {
+    state.checking = false;
+    state.mode = 'play';
+    showScreen('start'); // showScreen() stops any playing audio
+  }
+
   function goToNext() {
     state.index += 1;
     state.checking = false;
@@ -620,6 +627,7 @@ export function createSpellingGame({ activity }) {
       }
     });
     el('btn-back').addEventListener('click', enterReview);
+    el('btn-home').addEventListener('click', goHome);
     document.addEventListener('keydown', onKeydown);
   }
 
